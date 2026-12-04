@@ -1,7 +1,2076 @@
 {
-  "generated_at": "2026-10-24T06:02:40Z",
+  "generated_at": "2026-12-04T06:03:58Z",
   "since": "2026-07-01",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "headline": "review: fit each seat's prompt under its CLI limit, PR text first, per-seat coverage (YED-547 F7)",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 458,
+          "title": "review: fit each seat's prompt under its CLI limit, PR text first, per-seat coverage (YED-547 F7)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/458"
+        },
+        {
+          "repo": "pipeline",
+          "num": 457,
+          "title": "fix(YED-547): canary F11: one spawn property probe replaces six per-tool orchestration probes",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/457"
+        }
+      ],
+      "linear": [
+        "YED-547"
+      ],
+      "metrics": {
+        "prs": 2,
+        "commits": 2,
+        "sessions": 6,
+        "tools": 65
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "Gemini and Codex became permanent co-authors, and my style rules became one registry",
+      "summary": "I stopped treating other models as optional second opinions. Gemini and Codex are now permanent co-authors and judges: a council script has all three models answer a brief blind and then answer each other, and every turn is saved verbatim with a hash, so I can check that nothing was filtered. Content goes through the same loop. Claude drafts three variants, one per reader. Gemini and Codex edit in spans that cite rule IDs. All three rank blind, and a ballot only counts if it quotes the sentence that decided it. Underneath sits style guide v3: 61 rules in one registry, each with an ID, a precedence tier and pass and fail examples, compiled into both the editor pack and the ranking rubric so the two can't drift apart.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 456,
+          "title": "fix(YED-547): FID-04: a share of a stated sample needs its denominator, not a baseline (Alex, D5)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/456"
+        },
+        {
+          "repo": "pipeline",
+          "num": 455,
+          "title": "fix(YED-535): lock down the Gemini and Codex seat tool surfaces",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/455"
+        },
+        {
+          "repo": "pipeline",
+          "num": 454,
+          "title": "docs(YED-546): CLAUDE.md: style registry, 3 variants by reader, Higgsfield imagery",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/454"
+        },
+        {
+          "repo": "pipeline",
+          "num": 453,
+          "title": "feat(YED-546): style guide v3: one rule registry, compiled editor pack and rubric, conflicts resolved",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/453"
+        },
+        {
+          "repo": "pipeline",
+          "num": 452,
+          "title": "feat(YED-545): three-model content loop: Claude writes, Gemini + Codex edit, all three rank",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/452"
+        },
+        {
+          "repo": "pipeline",
+          "num": 451,
+          "title": "feat(YED-544): seat gate refuses only an email address or a phone number",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/451"
+        },
+        {
+          "repo": "pipeline",
+          "num": 450,
+          "title": "docs(YED-517): invariant 4: nothing is off the record (Alex, 2 Dec)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/450"
+        },
+        {
+          "repo": "pipeline",
+          "num": 449,
+          "title": "content(12/01): Build Without Breaking post-event carousel",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/449"
+        },
+        {
+          "repo": "pipeline",
+          "num": 447,
+          "title": "feat(YED-534): seat context layer: REQUEST broker over pinned git objects, auto-context, --attach",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/447"
+        }
+      ],
+      "linear": [
+        "YED-517",
+        "YED-534",
+        "YED-535",
+        "YED-544",
+        "YED-545",
+        "YED-546",
+        "YED-547"
+      ],
+      "metrics": {
+        "prs": 9,
+        "commits": 9,
+        "sessions": 51,
+        "tools": 11947
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "feat(YED-517): review.py: the three-model review engine (Claude drives; Codex verifies; Gemini cold-reads)",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 444,
+          "title": "feat(YED-517): review.py: the three-model review engine (Claude drives; Codex verifies; Gemini cold-reads)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/444"
+        },
+        {
+          "repo": "pipeline",
+          "num": 443,
+          "title": "feat(YED-517): second_opinion.py + council.py: Gemini as a permanent co-author, verbatim",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/443"
+        }
+      ],
+      "linear": [
+        "YED-517"
+      ],
+      "metrics": {
+        "prs": 2,
+        "commits": 2,
+        "sessions": 4,
+        "tools": 103
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "My Notion writer was grading its own homework, so I took the pen away",
+      "summary": "A short holiday week, spent turning promises into code. Claims drawn from email were private by policy; now a code check keeps them out of every public output, and CI fails if any private working file is tracked. The bigger fix was the Notion writer. It's a model, and its read-back was the same model checking its own work, which let dropped properties and quietly retyped text through. Properties and body now go in separate calls, and a check with no model in it re-reads every page and fails on any difference from the payload.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 442,
+          "title": "fix(YED-286, YED-380): notion-writer splits property and body calls; a deterministic read-back proves every write",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/442"
+        }
+      ],
+      "linear": [
+        "YED-286",
+        "YED-380"
+      ],
+      "metrics": {
+        "prs": 1,
+        "commits": 1,
+        "sessions": 10,
+        "tools": 402
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "feat(YED-448): report-only freshness line at session start on esep-mini",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 441,
+          "title": "feat(YED-448): report-only freshness line at session start on esep-mini",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/441"
+        },
+        {
+          "repo": "pipeline",
+          "num": 429,
+          "title": "chore(YED-298): stop saying the pre2b rollback is available",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/429"
+        }
+      ],
+      "linear": [
+        "YED-298",
+        "YED-448"
+      ],
+      "metrics": {
+        "prs": 2,
+        "commits": 2,
+        "sessions": 1,
+        "tools": 15
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "headline": "fix(YED-508): theme-sweeper emits one JSON object and corrects in place, never appends prose",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 440,
+          "title": "fix(YED-508): theme-sweeper emits one JSON object and corrects in place, never appends prose",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/440"
+        },
+        {
+          "repo": "pipeline",
+          "num": 439,
+          "title": "fix(YED-507): parity reads multi-line $re$ literals and fails loud; CI runs on every parity input",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/439"
+        },
+        {
+          "repo": "pipeline",
+          "num": 438,
+          "title": "GUARD-ADJACENT feat(YED-509): 0032 mi.fact excludes email_signal claims (ADR-16, Themes moving)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/438"
+        },
+        {
+          "repo": "pipeline",
+          "num": 437,
+          "title": "chore(YED-481): pin factory core to a86f07d (client-id, no deprecation warning)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/437"
+        },
+        {
+          "repo": "pipeline",
+          "num": 436,
+          "title": "fix(YED-363): CI fails on any tracked private working file; post-event working files live in one private dir",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/436"
+        },
+        {
+          "repo": "pipeline",
+          "num": 435,
+          "title": "feat(YED-459): email_signal claims never reach public output (ADR-16), enforced in code",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/435"
+        },
+        {
+          "repo": "pipeline",
+          "num": 434,
+          "title": "fix(YED-316): parity extractor parses the pattern with ast, not the first line ending in \")\"",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/434"
+        },
+        {
+          "repo": "pipeline",
+          "num": 433,
+          "title": "fix(YED-502): sweep manifest parse ignores trailing prose after the JSON object",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/433"
+        },
+        {
+          "repo": "hub",
+          "num": 77,
+          "title": "feat(in-flight): rooms-and-voice 11/24 status: router merged, run 1 waiting on an uploaded room, holiday-week plan",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/77"
+        }
+      ],
+      "linear": [
+        "YED-316",
+        "YED-363",
+        "YED-459",
+        "YED-481",
+        "YED-502",
+        "YED-507",
+        "YED-508",
+        "YED-509"
+      ],
+      "metrics": {
+        "prs": 9,
+        "commits": 9,
+        "sessions": 0,
+        "tools": 0
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "headline": "Every claim now has to show the sentence it came from",
+      "summary": "Researchers now write each claim from a quote, and code flags any figure in a claim that its quote doesn't contain. The quote itself is re-taken from page text that code fetched, not text a model says it saw. Three migrations closed the database's default public access: views run with owner rights, new tables stop granting to anonymous roles, and the old grants are revoked. I also settled what's on the record: public talks are, and no keyword scan decides otherwise. The person researcher stopped guessing pronouns from names, and my own pages no longer feed my graph as if they were outside evidence.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 428,
+          "title": "feat(YED-495): ledger quotes re-derived from page text code fetched (Step 3.5)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/428"
+        },
+        {
+          "repo": "pipeline",
+          "num": 427,
+          "title": "feat(YED-498): Evidence Set sections written in code + one shared event slug",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/427"
+        },
+        {
+          "repo": "pipeline",
+          "num": 426,
+          "title": "feat(GTM-34): 0031 public.v_public_spine_stats, 4 aggregate numbers for the hub, anon-readable",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/426"
+        },
+        {
+          "repo": "pipeline",
+          "num": 425,
+          "title": "privacy-fix(YED-479): words never make anything off the record in substrate/prose_extract (YED-389)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/425"
+        },
+        {
+          "repo": "pipeline",
+          "num": 424,
+          "title": "docs(YED-479): only the Notion checkbox marks off the record; pass the flag to synthesizer + output-evaluator",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/424"
+        },
+        {
+          "repo": "pipeline",
+          "num": 422,
+          "title": "feat(YED-483): 0030 revoke existing anon/authenticated grants; TEMP no longer to PUBLIC",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/422"
+        }
+      ],
+      "linear": [
+        "YED-389",
+        "YED-479",
+        "YED-483",
+        "YED-495",
+        "YED-498"
+      ],
+      "metrics": {
+        "prs": 6,
+        "commits": 6,
+        "sessions": 85,
+        "tools": 13135
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "headline": "feat(YED-489): own_surface() keeps Alex's own pages out of the graph at both web ingestion points",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 423,
+          "title": "feat(YED-489): own_surface() keeps Alex's own pages out of the graph at both web ingestion points",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/423"
+        },
+        {
+          "repo": "pipeline",
+          "num": 421,
+          "title": "feat(YED-484): lane 1 delta_wow reads prod; lane-created companies carry source ats_pulse",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/421"
+        },
+        {
+          "repo": "pipeline",
+          "num": 420,
+          "title": "fix(YED-485): quote_check exempts a company/person ledger's own name and binds it to the page",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/420"
+        },
+        {
+          "repo": "pipeline",
+          "num": 419,
+          "title": "feat(YED-475): researchers write each claim from its quote; fanout audits claim figures missing from the quote",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/419"
+        },
+        {
+          "repo": "pipeline",
+          "num": 418,
+          "title": "fix(YED-480): pronoun fidelity in person-researcher + synthesizer; fanout audit flags gendered pronouns",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/418"
+        },
+        {
+          "repo": "pipeline",
+          "num": 417,
+          "title": "feat(YED-327): lane 1 hiring pulse writes its weekly events to prod",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/417"
+        },
+        {
+          "repo": "pipeline",
+          "num": 416,
+          "title": "feat(YED-482): 0029 stop default grants to anon/authenticated on new objects",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/416"
+        },
+        {
+          "repo": "pipeline",
+          "num": 415,
+          "title": "chore(YED-311): main's 0028 = the version applied on prod (#413, cc83002)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/415"
+        },
+        {
+          "repo": "pipeline",
+          "num": 414,
+          "title": "feat(YED-476): Deep Read slices from code; The Frame gets a source index; fanout reports quote_dropped",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/414"
+        },
+        {
+          "repo": "pipeline",
+          "num": 412,
+          "title": "docs(YED-389): public talks are on the record; CLAUDE.md invariant 4 + synthesizer Rule 4",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/412"
+        },
+        {
+          "repo": "pipeline",
+          "num": 411,
+          "title": "fix(YED-474): Graph.post splits mixed-key bulk inserts (PGRST102); fake server enforces uniform keys",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/411"
+        },
+        {
+          "repo": "pipeline",
+          "num": 410,
+          "title": "feat(YED-311): 0028 signal_read views run with owner rights; anon base-table reads closed",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/410"
+        },
+        {
+          "repo": "pipeline",
+          "num": 409,
+          "title": "fix(YED-389): off the record = the Notion checkbox only; drop the word scan",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/409"
+        },
+        {
+          "repo": "pipeline",
+          "num": 405,
+          "title": "feat(YED-437): stage-prose retire writes reject-claims' canonical keys",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/405"
+        },
+        {
+          "repo": "pipeline",
+          "num": 403,
+          "title": "feat(YED-298): 0027 retire schema pre2b (guarded CASCADE) + twin rehearsal",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/403"
+        }
+      ],
+      "linear": [
+        "YED-298",
+        "YED-311",
+        "YED-327",
+        "YED-389",
+        "YED-437",
+        "YED-474",
+        "YED-475",
+        "YED-476",
+        "YED-480",
+        "YED-482",
+        "YED-484",
+        "YED-485",
+        "YED-489"
+      ],
+      "metrics": {
+        "prs": 15,
+        "commits": 15,
+        "sessions": 2,
+        "tools": 1
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "headline": "I'd put a truth test where I needed a traceability test",
+      "summary": "I attacked my own PII guard with disguised and non-ASCII contact details and found four email and phone shapes that slipped through. Each one is now closed and pinned by a mutation-tested selftest, and the guard fails closed if its denylist goes missing. The better lesson came from a gate I'd added the same week. Web claims needed a judge's 'supported' verdict before approval, nothing was writing verdicts, so every new research claim stalled. My second-fix rule sent it to an architect review, which found the mismatch: the policy asks whether the source says it, not whether it's true. The replacement is deterministic. Every claim carries up to 25 words copied verbatim from its page, and code checks the match.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 408,
+          "title": "GUARD fix(YED-468): Python-only folds close 4 phone/email leak shapes",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/408"
+        },
+        {
+          "repo": "pipeline",
+          "num": 407,
+          "title": "feat(YED-467): quote-match-v1 — deterministic traceability check opens the web_verified approval gate",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/407"
+        },
+        {
+          "repo": "pipeline",
+          "num": 406,
+          "title": "feat(YED-451): research ledger carries a verbatim page quote + fetch time into claim.source_quote (0026)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/406"
+        },
+        {
+          "repo": "pipeline",
+          "num": 404,
+          "title": "GUARD fix(YED-464, YED-324, YED-299): keep-alive reopen, fail closed on missing denylist, mutation-tested selftests",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/404"
+        },
+        {
+          "repo": "pipeline",
+          "num": 401,
+          "title": "feat(YED-451): 0026 on no_contact_pii_v2 (NOT VALID + VALIDATE) + twin rehearsal script",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/401"
+        },
+        {
+          "repo": "pipeline",
+          "num": 400,
+          "title": "GUARD fix: allow claim.source_quote + source_quote_fetched_at (0026)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/400"
+        },
+        {
+          "repo": "pipeline",
+          "num": 399,
+          "title": "chore(YED-355): pin factory to core-v0 a848480 (self-gated core, CLI integrity pin)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/399"
+        },
+        {
+          "repo": "pipeline",
+          "num": 398,
+          "title": "chore(YED-392): twin rehearsal harness + proven rollback for migration 0025",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/398"
+        },
+        {
+          "repo": "pipeline",
+          "num": 397,
+          "title": "fix(YED-394): prose prepass — H1 is the title, keep Stat card / Evidence set, name the reason for a zero",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/397"
+        },
+        {
+          "repo": "pipeline",
+          "num": 396,
+          "title": "fix(YED-392, YED-318, YED-323): guard layer contracts — Unicode-category canonicalization, declared-ID map, shared probe corpus",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/396"
+        },
+        {
+          "repo": "pipeline",
+          "num": 395,
+          "title": "feat(YED-461): /post-event-content commits the carousel to a content branch + PR",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/395"
+        },
+        {
+          "repo": "pipeline",
+          "num": 394,
+          "title": "docs(YED-409): retrieve.py docstring — it IS called (event-deep-research Step 1.7a), not 'no command calls this today'",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/394"
+        },
+        {
+          "repo": "pipeline",
+          "num": 393,
+          "title": "fix(YED-423): healthcheck_2b — coverage rule skips dry-run lanes; kind isolation on latest snapshot",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/393"
+        },
+        {
+          "repo": "pipeline",
+          "num": 392,
+          "title": "docs(CLAUDE.md + pre-event skill): A–D day posts, pre-event HubSpot, agent loading, every-push rule",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/392"
+        },
+        {
+          "repo": "pipeline",
+          "num": 391,
+          "title": "GUARD-ADJACENT feat(YED-451): judge-record allowlist + web_verified judge gate + verdict backfill (not run) + 0026 proposal",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/391"
+        },
+        {
+          "repo": "pipeline",
+          "num": 387,
+          "title": "feat(YED-455): demote-claims + approve-claims --ids-file (ID-scoped claim review verbs)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/387"
+        },
+        {
+          "repo": "pipeline",
+          "num": 385,
+          "title": "chore(settings): allow gh pr update-branch (Alex, g1118-t3, 2026-11-19)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/385"
+        },
+        {
+          "repo": "pipeline",
+          "num": 383,
+          "title": "fix(YED-392, YED-324): guard reads obfuscated and non-ASCII contacts; DB backstop 0025 (not applied)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/383"
+        },
+        {
+          "repo": "pipeline",
+          "num": 368,
+          "title": "fix(YED-417): reject-claims --reasons-file; claim status only via substrate verbs",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/368"
+        },
+        {
+          "repo": "pipeline",
+          "num": 363,
+          "title": "YED-384/YED-429: claim extractor v2 + stage-v2 (dry-run) + spine_client 0023 allowlist",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/363"
+        },
+        {
+          "repo": "pipeline",
+          "num": 316,
+          "title": "fix(YED-376): re-label two not-attended events as researched",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/316"
+        },
+        {
+          "repo": "pipeline",
+          "num": 306,
+          "title": "fix(YED-304): W2 backfill dry-run on twin — read public.topic post-swap, exclude merge tombstones",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/306"
+        },
+        {
+          "repo": "pipeline",
+          "num": 304,
+          "title": "fix(YED-304): hiring-pulse prior-week twin read — real event_date filters, loud API failures",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/304"
+        },
+        {
+          "repo": "pipeline",
+          "num": 303,
+          "title": "feat(YED-304): nightly kNN topic-cluster baseline re-validation in MI healthcheck",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/303"
+        }
+      ],
+      "linear": [
+        "YED-299",
+        "YED-304",
+        "YED-318",
+        "YED-323",
+        "YED-324",
+        "YED-355",
+        "YED-376",
+        "YED-384",
+        "YED-392",
+        "YED-394",
+        "YED-409",
+        "YED-417",
+        "YED-423",
+        "YED-429",
+        "YED-451",
+        "YED-455",
+        "YED-461",
+        "YED-464",
+        "YED-467",
+        "YED-468"
+      ],
+      "metrics": {
+        "prs": 24,
+        "commits": 24,
+        "sessions": 2,
+        "tools": 34
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "headline": "docs(mini-runner): the two clones on esep-mini are intentional; never merge or delete either",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 389,
+          "title": "chore(YED-355): pin factory core to 862a7f2 (token-expiry alert)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/389"
+        },
+        {
+          "repo": "pipeline",
+          "num": 388,
+          "title": "content(11/18): Postgres Mistakes post-event carousel (5 slides, 4:5)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/388"
+        },
+        {
+          "repo": "pipeline",
+          "num": 386,
+          "title": "docs(adr): ADR-16 — research-lane email_signal claims may stay, private by construction (Alex, g1118-t2)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/386"
+        },
+        {
+          "repo": "pipeline",
+          "num": 384,
+          "title": "docs(command-center): ask Alex through the Inbox — one structured, answer-in-place card per need",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/384"
+        },
+        {
+          "repo": "pipeline",
+          "num": 380,
+          "title": "docs(mini-runner): the two clones on esep-mini are intentional; never merge or delete either",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/380"
+        },
+        {
+          "repo": "pipeline",
+          "num": 371,
+          "title": "content: carousels + visual briefs for 11/10–11/17, Visdom layers proposal",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/371"
+        },
+        {
+          "repo": "pipeline",
+          "num": 370,
+          "title": "docs(factory): agent rules for the live merge gate (YED-352)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/370"
+        },
+        {
+          "repo": "pipeline",
+          "num": 369,
+          "title": "content(wk 11/16): pre-event carousels for Voice AI Workshop, Postgres Mistakes, Upcoming Week",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/369"
+        },
+        {
+          "repo": "pipeline",
+          "num": 312,
+          "title": "docs(YED-361): spec index rows for E-11 (In Flight) and E-12 (hub colourway)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/312"
+        }
+      ],
+      "linear": [
+        "YED-352",
+        "YED-355",
+        "YED-361"
+      ],
+      "metrics": {
+        "prs": 9,
+        "commits": 9,
+        "sessions": 18,
+        "tools": 1487
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "headline": "Two machines, one memory, and a rule against two-way sync",
+      "summary": "I re-planned on 18 Nov down to a few tracks and gave each one a cold-start page that every session updates before it stops, so no session starts blind. Then I made the laptop and the Mac mini agree. Private inputs sync one way, laptop to mini. Memory does too, with a twist from the research: continuous two-way sync is the most reported failure, so anything the mini learns lands in an inbox I promote from, never straight into memory. A daily parity check and /freshen tell any session how stale it is. Gotcha of the day: git worktrees skip symlinks, so the private files became hard links.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 382,
+          "title": "fix(role-radar): drop nonprofit / education / ed-tech territory roles (Alex, 2026-11-18)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/382"
+        },
+        {
+          "repo": "pipeline",
+          "num": 381,
+          "title": "fix(YED-447): handled memory-inbox items no longer bounce back each hour",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/381"
+        },
+        {
+          "repo": "pipeline",
+          "num": 379,
+          "title": "feat(YED-447): /memory-inbox — rubric-driven promotion of the mini memory inbox; laptop /freshen triggers it",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/379"
+        },
+        {
+          "repo": "pipeline",
+          "num": 378,
+          "title": "feat(YED-411 step 6): daily read-only laptop<->mini parity check; /freshen shows parity",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/378"
+        },
+        {
+          "repo": "pipeline",
+          "num": 377,
+          "title": "feat(YED-411 step 4): one-way Claude memory laptop -> mini with a promotion inbox; /freshen",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/377"
+        },
+        {
+          "repo": "pipeline",
+          "num": 376,
+          "title": "fix(YED-411): private files are hard links (worktrees skip symlinks); sync writes --inplace",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/376"
+        },
+        {
+          "repo": "pipeline",
+          "num": 375,
+          "title": "feat(YED-411): one-way private-input sync laptop -> mini, installed only into gitignored, untracked paths",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/375"
+        },
+        {
+          "repo": "pipeline",
+          "num": 374,
+          "title": "fix(YED-441): mini model jobs use a long-lived token from .env, not the keychain login",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/374"
+        },
+        {
+          "repo": "pipeline",
+          "num": 373,
+          "title": "fix(YED-443): sweep plan step handles unthemed seeds (null theme crash)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/373"
+        },
+        {
+          "repo": "pipeline",
+          "num": 372,
+          "title": "docs: Command Center cold-start contract — every push updates its track's private page",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/372"
+        },
+        {
+          "repo": "hub",
+          "num": 76,
+          "title": "feat(in-flight): 11/18 session results — privacy triage done, sweep fix in review, eval ready to sign",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/76"
+        },
+        {
+          "repo": "hub",
+          "num": 75,
+          "title": "In Flight reset: three public tracks + the plan behind them (11/18 re-plan)",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/75"
+        }
+      ],
+      "linear": [
+        "YED-411",
+        "YED-441",
+        "YED-443",
+        "YED-447"
+      ],
+      "metrics": {
+        "prs": 12,
+        "commits": 12,
+        "sessions": 145,
+        "tools": 75459
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "headline": "fix(market_brief): real event titles for rooms; bracketed names no longer read as NEW",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 367,
+          "title": "fix(factory): run .claude/scripts/test_*.py in factory-tests (YED-352)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/367"
+        },
+        {
+          "repo": "pipeline",
+          "num": 366,
+          "title": "fix(market_brief): real event titles for rooms; bracketed names no longer read as NEW",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/366"
+        }
+      ],
+      "linear": [
+        "YED-352"
+      ],
+      "metrics": {
+        "prs": 2,
+        "commits": 2,
+        "sessions": 11,
+        "tools": 1102
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "headline": "I backtested my merge gate on 60 PRs before letting it near the repo",
+      "summary": "I put an agent merge gate in front of the repo and ran its tier policy against the last 60 merged PRs before trusting it. 53 of 60 would have needed my review, which was mostly right, but one rule fired on any diff that merely mentioned the database client, 25 PRs' worth, so I cut it. The mini ran its first scheduled model job: a 05:30 daily theme sweep that can only search and fetch, with the shell doing every write. Graph v2 landed as ADR-15: sources graded for reliability, corroboration counted only across independent sources, a 'disputed' status and a retraction cascade. And I corrected my own bake-off: the free data stack plus Clay cleared 1 of 3 quality floors, not the 3 I'd reported.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 361,
+          "title": "content(frontier): final track A probe spec and live scorecard from 10/30",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/361"
+        },
+        {
+          "repo": "pipeline",
+          "num": 360,
+          "title": "docs: history entry for tiered merging (YED-352)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/360"
+        },
+        {
+          "repo": "pipeline",
+          "num": 359,
+          "title": "chore: pin factory core 89ed598 (App-signed factory-verdict)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/359"
+        },
+        {
+          "repo": "pipeline",
+          "num": 358,
+          "title": "feat(mini-runner): laptop pulls the mini's Notion export, read-only (YED-416)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/358"
+        },
+        {
+          "repo": "pipeline",
+          "num": 355,
+          "title": "fix(YED-419, YED-418): reconcile — predated transcripts flag; research counted by lane",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/355"
+        },
+        {
+          "repo": "pipeline",
+          "num": 343,
+          "title": "YED-384: graph v2 — ADR-15, migrations 0023 + 0024 (applied to prod), rehearsals",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/343"
+        }
+      ],
+      "linear": [
+        "YED-352",
+        "YED-384",
+        "YED-416",
+        "YED-418",
+        "YED-419"
+      ],
+      "metrics": {
+        "prs": 6,
+        "commits": 6,
+        "sessions": 0,
+        "tools": 0
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "headline": "fix(YED-354): correct lane 2 run 1b — $0 + Clay clears 1 of 3 floors, not 3",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 357,
+          "title": "fix(notion_export): count Alex's comments with a personal access token",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/357"
+        },
+        {
+          "repo": "pipeline",
+          "num": 354,
+          "title": "fix(YED-341): run every prod-secret reader in a main-only prod environment",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/354"
+        },
+        {
+          "repo": "pipeline",
+          "num": 353,
+          "title": "fix(YED-354): correct lane 2 run 1b — $0 + Clay clears 1 of 3 floors, not 3",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/353"
+        },
+        {
+          "repo": "pipeline",
+          "num": 352,
+          "title": "feat(mini-runner): Notion incremental export + Monday Market Brief jobs",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/352"
+        },
+        {
+          "repo": "pipeline",
+          "num": 351,
+          "title": "Tune factory tier policy from a 60-PR backtest (YED-352)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/351"
+        },
+        {
+          "repo": "pipeline",
+          "num": 350,
+          "title": "Factory trial T0: merge tiers reference (YED-352)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/350"
+        },
+        {
+          "repo": "pipeline",
+          "num": 349,
+          "title": "Adopt the agent factory gate (YED-352 pilot)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/349"
+        },
+        {
+          "repo": "pipeline",
+          "num": 348,
+          "title": "fix(YED-414): theme sweep strips a prose preamble before the manifest JSON",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/348"
+        },
+        {
+          "repo": "pipeline",
+          "num": 347,
+          "title": "fix(mini-runner): re-exec after a self-changing pull; failure and login alerts",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/347"
+        },
+        {
+          "repo": "pipeline",
+          "num": 346,
+          "title": "feat(YED-384): daily theme sweep on the mini runner — first scheduled model job",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/346"
+        }
+      ],
+      "linear": [
+        "YED-341",
+        "YED-352",
+        "YED-354",
+        "YED-384",
+        "YED-414"
+      ],
+      "metrics": {
+        "prs": 10,
+        "commits": 10,
+        "sessions": 27,
+        "tools": 1672
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "headline": "chore: Notion SQL allowance correction + Frontier 10/30 identity-merge log",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 345,
+          "title": "chore: Notion SQL allowance correction + Frontier 10/30 identity-merge log",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/345"
+        },
+        {
+          "repo": "pipeline",
+          "num": 344,
+          "title": "feat: /event-deep-research Steps 2+2.5 as a saved workflow (event-research-fanout)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/344"
+        },
+        {
+          "repo": "pipeline",
+          "num": 342,
+          "title": "fix(YED-406): reconcile alias file for session/undated briefs + dash-agnostic ensure_document refs",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/342"
+        },
+        {
+          "repo": "pipeline",
+          "num": 341,
+          "title": "feat(YED-407): prose_extract selfcheck — second gate drops context-free fragments",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/341"
+        },
+        {
+          "repo": "pipeline",
+          "num": 340,
+          "title": "feat(YED-407): approve-claims --lane research + reversible reject-claims verb",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/340"
+        },
+        {
+          "repo": "pipeline",
+          "num": 338,
+          "title": "feat(YED-386): substrate link-research — researched events for pre-0022 research briefs, claims attached",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/338"
+        },
+        {
+          "repo": "hub",
+          "num": 73,
+          "title": "feat(E-11): capability audit card — eval runner and research workflow done",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/73"
+        },
+        {
+          "repo": "hub",
+          "num": 71,
+          "title": "E-11: tested-not-vibed — backfill claim review results",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/71"
+        },
+        {
+          "repo": "hub",
+          "num": 70,
+          "title": "E-11: tested-not-vibed — 11/14 source decision, run 2, backfill wave 1",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/70"
+        }
+      ],
+      "linear": [
+        "YED-386",
+        "YED-406",
+        "YED-407"
+      ],
+      "metrics": {
+        "prs": 9,
+        "commits": 10,
+        "sessions": 0,
+        "tools": 0
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "headline": "The biggest day of the month, and the fix I like best deleted one word",
+      "summary": "Most of the day went into the discovery loop. A sweeper agent reads the web for one theme and returns only JSON; a validator drops bad items instead of the whole batch; and the new Monday Market Brief reads the whole graph. The brief tests 'themes moving' against a shuffled baseline. On its first run it flagged 1 theme of 31 where chance alone gives 2.3, and it said so: no information. The Mac mini became an always-on job runner. The fix I like best removed one word. Three web-research agents could read local files, which combined with untrusted pages and an outbound channel is the lethal trifecta. They never needed Read, so now they don't have it.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 339,
+          "title": "fix(YED-398): notion_payload.py refuses property names the target database lacks",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/339"
+        },
+        {
+          "repo": "pipeline",
+          "num": 337,
+          "title": "ops(YED-395): hourly read-only pull of laptop inputs to esep-mini; reconcile reads the mirror",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/337"
+        },
+        {
+          "repo": "pipeline",
+          "num": 335,
+          "title": "ops(YED-347): move the launchd runner checkout to ~/Developer (TCC blocks ~/Documents)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/335"
+        },
+        {
+          "repo": "pipeline",
+          "num": 334,
+          "title": "fix(YED-387): build-idea rows link the event via Project Ideas' 'Event' relation, not 'Events'",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/334"
+        },
+        {
+          "repo": "pipeline",
+          "num": 333,
+          "title": "ops(YED-347): esep-mini runner — launchd jobs (reconcile, smoke) + Remote Control keep-alive + runbook",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/333"
+        },
+        {
+          "repo": "pipeline",
+          "num": 332,
+          "title": "feat(YED-387): post-event router (Step 3.8e), lite debrief mode, one event name (YED-373)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/332"
+        },
+        {
+          "repo": "pipeline",
+          "num": 331,
+          "title": "fix(YED-384): market brief counts validator-dropped sweep items; stale selftest updated for #327",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/331"
+        },
+        {
+          "repo": "pipeline",
+          "num": 330,
+          "title": "feat(YED-384): prose claim extraction — prepass, gate, stage-prose, batch + OTR refusal (YED-391)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/330"
+        },
+        {
+          "repo": "pipeline",
+          "num": 329,
+          "title": "feat(YED-384): Monday Market Brief v1 — read-only generator",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/329"
+        },
+        {
+          "repo": "pipeline",
+          "num": 328,
+          "title": "chore(YED-349): twin rehearsal for migration 0021",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/328"
+        },
+        {
+          "repo": "pipeline",
+          "num": 327,
+          "title": "fix(YED-384): theme-sweeper kind vs source_kind; validator drops bad items, not the batch",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/327"
+        },
+        {
+          "repo": "pipeline",
+          "num": 326,
+          "title": "feat(YED-384): private originals vault (Google Drive) — vault.py + runbook",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/326"
+        },
+        {
+          "repo": "pipeline",
+          "num": 325,
+          "title": "fix(YED-388): drop Read from the three web-research agents (lethal-trifecta gap)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/325"
+        },
+        {
+          "repo": "pipeline",
+          "num": 324,
+          "title": "feat(YED-384): headless Notion brief export (backfill + incremental)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/324"
+        },
+        {
+          "repo": "pipeline",
+          "num": 323,
+          "title": "feat(YED-384): spine_client ALLOW for entity_alias + sweep_query (guard diff — Alex review)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/323"
+        },
+        {
+          "repo": "pipeline",
+          "num": 322,
+          "title": "feat(YED-384): migration 0022 — graph phase 1 shared schema (twin-rehearsed, not applied)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/322"
+        },
+        {
+          "repo": "pipeline",
+          "num": 320,
+          "title": "feat(YED-384): theme sweep read side — read-only sweeper agent, validator, seeder",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/320"
+        },
+        {
+          "repo": "pipeline",
+          "num": 319,
+          "title": "fix(YED-374): cut Rooms from post-event — drop the close-check rooms item and the Step 6 room line",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/319"
+        },
+        {
+          "repo": "pipeline",
+          "num": 318,
+          "title": "feat(YED-384): read-only graph reconciler (reconcile --report)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/318"
+        },
+        {
+          "repo": "pipeline",
+          "num": 314,
+          "title": "feat(YED-349): lane 2 company signals — free stack + Clay (dry-run until gates)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/314"
+        },
+        {
+          "repo": "pipeline",
+          "num": 305,
+          "title": "feat(YED-304): migration 0020 — public.feed_items lane-4 staging table (twin-rehearsed, merge gate for #270/#272)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/305"
+        },
+        {
+          "repo": "hub",
+          "num": 69,
+          "title": "feat(E-11): capability audit card — checks passed, runner decided",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/69"
+        },
+        {
+          "repo": "hub",
+          "num": 68,
+          "title": "feat(E-11): in-flight page — Claude capability audit",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/68"
+        },
+        {
+          "repo": "hub",
+          "num": 66,
+          "title": "E-11: tested-not-vibed — governance status report + claim fixes",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/66"
+        },
+        {
+          "repo": "hub",
+          "num": 65,
+          "title": "feat(E-11): status-report layer for in-flight pages + post-event card; cut Rooms tab",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/65"
+        }
+      ],
+      "linear": [
+        "YED-304",
+        "YED-347",
+        "YED-349",
+        "YED-373",
+        "YED-374",
+        "YED-384",
+        "YED-387",
+        "YED-388",
+        "YED-391",
+        "YED-395",
+        "YED-398"
+      ],
+      "metrics": {
+        "prs": 25,
+        "commits": 25,
+        "sessions": 134,
+        "tools": 60389
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "headline": "fix(YED-339): ignore root-level working files, GKY deliverables, journal private flags",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 311,
+          "title": "fix(YED-339): ignore root-level working files, GKY deliverables, journal private flags",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/311"
+        },
+        {
+          "repo": "hub",
+          "num": 64,
+          "title": "E-11: tested-not-vibed — full status update (11/10)",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/64"
+        },
+        {
+          "repo": "hub",
+          "num": 62,
+          "title": "feat(E-11): in-flight page — Tested, not vibed: GTM writing evals",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/62"
+        }
+      ],
+      "linear": [
+        "YED-339"
+      ],
+      "metrics": {
+        "prs": 3,
+        "commits": 3,
+        "sessions": 16,
+        "tools": 1791
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "headline": "Post-event runs could close green with steps skipped, so now they keep a record",
+      "summary": "A systems analysis of the post-event workflow found that runs could 'close green' with steps silently skipped. Every post-event run now keeps a run record and ends with a close-check against the real graph, so a skipped step shows up as a number. Post-event working files are private by default, because they hold other people's raw speech. The company-signals lane ran its first bake-off ahead of a data trial ending this month. On the hub, an 'In Flight' page now tracks projects in progress, and the site moved into the social colourway: dark navy with the acid-green signature.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 313,
+          "title": "feat(YED-372): post-event run-state ledger + Step 6.5 close-check + agent preflight",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/313"
+        },
+        {
+          "repo": "pipeline",
+          "num": 310,
+          "title": "fix(YED-335): post-event working files are private by default",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/310"
+        },
+        {
+          "repo": "hub",
+          "num": 60,
+          "title": "feat(E-12): hub in the social colourway: dark navy ground, acid-green signature",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/60"
+        },
+        {
+          "repo": "hub",
+          "num": 59,
+          "title": "feat(E-11): projects in flight — mission control tab",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/59"
+        }
+      ],
+      "linear": [
+        "YED-335",
+        "YED-372"
+      ],
+      "metrics": {
+        "prs": 4,
+        "commits": 5,
+        "sessions": 160,
+        "tools": 106517
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "headline": "feat(YED-332, YED-333): roster-only person links + lane 2 bake-off run 1",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 307,
+          "title": "feat(YED-332, YED-333): roster-only person links + lane 2 bake-off run 1",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/307"
+        }
+      ],
+      "linear": [
+        "YED-332",
+        "YED-333"
+      ],
+      "metrics": {
+        "prs": 1,
+        "commits": 1,
+        "sessions": 28,
+        "tools": 5189
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "headline": "Teaching a write-only graph to link and read",
+      "summary": "The week before, the graph held 4,543 claims and not one had ever been read back. This stretch gave it inputs and links. Lane 1 counts weekly job postings from public hiring boards; lane 3 pulls trending Hugging Face models and the week's papers. A backfill re-audited 1,946 old topic links, with Fable adjudicating the 783 disputed ones, and lifted research claims linked to a company or person from 55% to 82%. Every brief now logs which claims it used, so I can measure whether the graph earns its keep. The PII guard learned international phone formats and got a watcher whose failure triggers were registered before it ran.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 302,
+          "title": "fix(post-event-content): name the content-correspondent agent with its plugin prefix",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/302"
+        },
+        {
+          "repo": "pipeline",
+          "num": 301,
+          "title": "docs(YED-333): company-signals lane replacement stack at four price tiers",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/301"
+        },
+        {
+          "repo": "pipeline",
+          "num": 300,
+          "title": "feat(YED-307): lane 3 research_frontier — HF trending models + weekly papers",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/300"
+        },
+        {
+          "repo": "pipeline",
+          "num": 299,
+          "title": "fix(YED-330): posting-tailored keeps roles chronological, re-ranks bullets only",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/299"
+        },
+        {
+          "repo": "pipeline",
+          "num": 298,
+          "title": "feat(YED-307): lane 0 phase 3 — 39 missing companies created + relinked",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/298"
+        },
+        {
+          "repo": "pipeline",
+          "num": 297,
+          "title": "feat(YED-307): lane 0 phase 2 — legacy re-tag (Fable-adjudicated) + company links",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/297"
+        },
+        {
+          "repo": "pipeline",
+          "num": 296,
+          "title": "feat(YED-262): claim_usage logged on every brief — retrieve.py sidecar + stage-research --usage-from",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/296"
+        },
+        {
+          "repo": "pipeline",
+          "num": 294,
+          "title": "refactor(YED-264): remove resolve_claim_entities.py (guessed contract) + two write-time linking fallbacks in substrate.py",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/294"
+        },
+        {
+          "repo": "pipeline",
+          "num": 293,
+          "title": "fix(YED-304): restore the ats-pulse prior-read heredoc terminator + shell lint for the workflow",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/293"
+        },
+        {
+          "repo": "pipeline",
+          "num": 292,
+          "title": "feat(YED-280): /tailor-resume per-role key accounts + build description line",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/292"
+        },
+        {
+          "repo": "pipeline",
+          "num": 287,
+          "title": "fix(YED-326): post-merge review fixes — prod baseline, F2 selftests, checked_at handling",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/287"
+        }
+      ],
+      "linear": [
+        "YED-262",
+        "YED-264",
+        "YED-280",
+        "YED-304",
+        "YED-307",
+        "YED-326",
+        "YED-330",
+        "YED-333"
+      ],
+      "metrics": {
+        "prs": 11,
+        "commits": 11,
+        "sessions": 206,
+        "tools": 31328
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "headline": "feat(YED-307): lane 0 topic backfill — writer scripts + ID-only prod manifests",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 295,
+          "title": "feat(YED-307): lane 0 topic backfill — writer scripts + ID-only prod manifests",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/295"
+        },
+        {
+          "repo": "pipeline",
+          "num": 291,
+          "title": "fix(YED-311): 0019 revoke API-role write privileges on 9 MI spine tables + default ACL (rehearsed, NOT applied)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/291"
+        },
+        {
+          "repo": "pipeline",
+          "num": 290,
+          "title": "fix(YED-304): ats-pulse prior guard tests file reality, not the prior step's output string",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/290"
+        },
+        {
+          "repo": "pipeline",
+          "num": 288,
+          "title": "docs(YED-307): 0018 twin rehearsal PASS + apply order + claude-review required check",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/288"
+        },
+        {
+          "repo": "pipeline",
+          "num": 286,
+          "title": "fix(YED-307): 0018 row-count assertion runs the UPDATE inside the DO block",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/286"
+        },
+        {
+          "repo": "pipeline",
+          "num": 285,
+          "title": "docs(YED-319): twin rehearsal of migration 0017 — ALL GATES GREEN",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/285"
+        },
+        {
+          "repo": "pipeline",
+          "num": 284,
+          "title": "fix(YED-307): healthcheck layer 5 alarms only active lanes",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/284"
+        },
+        {
+          "repo": "pipeline",
+          "num": 282,
+          "title": "fix(YED-304): lane 1 review rev 3 — lane_run writes to prod by decision, registry-key FK fix, honest items_written, hardened 0018",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/282"
+        },
+        {
+          "repo": "pipeline",
+          "num": 281,
+          "title": "feat(YED-326): F2 acknowledged-baseline file — the weekly watcher reviews only the delta",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/281"
+        },
+        {
+          "repo": "pipeline",
+          "num": 280,
+          "title": "feat(YED-307): spine_client ALLOW rows for 0016 tables",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/280"
+        },
+        {
+          "repo": "pipeline",
+          "num": 279,
+          "title": "feat(YED-320): PII guard watcher — refusal telemetry, read-only shadow scan, pre-registered triggers F1–F6 [human review]",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/279"
+        },
+        {
+          "repo": "pipeline",
+          "num": 278,
+          "title": "feat(YED-307): Step 3.8d in-session theme assignment + general-topic rule",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/278"
+        },
+        {
+          "repo": "pipeline",
+          "num": 277,
+          "title": "fix(YED-309): PII guard catches international phone formats (client + 0017 backstop, NOT applied)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/277"
+        },
+        {
+          "repo": "pipeline",
+          "num": 275,
+          "title": "fix(YED-312): topic_intel_compute dry-run enforces read-only in-session (pooler ignores PGOPTIONS)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/275"
+        },
+        {
+          "repo": "pipeline",
+          "num": 274,
+          "title": "feat(YED-307): ADR-13 + migration 0016 mi_semantic_layer",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/274"
+        },
+        {
+          "repo": "pipeline",
+          "num": 273,
+          "title": "feat(YED-304): slice.py rendering-only slice explorer over public.mi_slice (twin-only)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/273"
+        },
+        {
+          "repo": "pipeline",
+          "num": 271,
+          "title": "feat(YED-304): lane 1 hiring pulse — ats_pulse.py weekly counts + scheduled Action",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/271"
+        },
+        {
+          "repo": "pipeline",
+          "num": 269,
+          "title": "feat(YED-304): lane_run freshness layer in healthcheck_2b (layer 5) + role_posted warn until YED-322",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/269"
+        },
+        {
+          "repo": "pipeline",
+          "num": 268,
+          "title": "docs(YED-304): market lens + slice layer design",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/268"
+        },
+        {
+          "repo": "pipeline",
+          "num": 267,
+          "title": "docs(YED-304): revise dynamic-taxonomy proposal to reviewed V1 scope",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/267"
+        },
+        {
+          "repo": "pipeline",
+          "num": 264,
+          "title": "docs(YED-304): topic clustering gap — spec, W4 data fixes, fixture, W2 baseline study, dynamic-taxonomy proposal",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/264"
+        },
+        {
+          "repo": "pipeline",
+          "num": 262,
+          "title": "YED-297: nightly PII column audit (flag if a column exists, fail only if exposed)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/262"
+        },
+        {
+          "repo": "pipeline",
+          "num": 261,
+          "title": "YED-296: scrub legacy email from pre2b.person (migration 0015 + twin rehearsal)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/261"
+        },
+        {
+          "repo": "hub",
+          "num": 58,
+          "title": "feat(E-04): read-only market-intel heatmap over the merged 0016 mi_slice contract",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/58"
+        }
+      ],
+      "linear": [
+        "YED-296",
+        "YED-297",
+        "YED-304",
+        "YED-307",
+        "YED-309",
+        "YED-311",
+        "YED-312",
+        "YED-319",
+        "YED-320",
+        "YED-322",
+        "YED-326"
+      ],
+      "metrics": {
+        "prs": 24,
+        "commits": 25,
+        "sessions": 25,
+        "tools": 824
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "headline": "W1 (YED-304): allowlist cluster assignment columns on topic in spine_client",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 265,
+          "title": "W1 (YED-304): allowlist cluster assignment columns on topic in spine_client",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/265"
+        },
+        {
+          "repo": "pipeline",
+          "num": 263,
+          "title": "fix(render_carousel): percent-encode file:// URLs so '?'/'#' in folder names render (YED-301)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/263"
+        }
+      ],
+      "linear": [
+        "YED-301",
+        "YED-304"
+      ],
+      "metrics": {
+        "prs": 2,
+        "commits": 2,
+        "sessions": 19,
+        "tools": 2963
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "headline": "Before removing a column of email addresses, I rehearsed it on a twin",
+      "summary": "Old email addresses were still sitting in a legacy column of my knowledge graph, against the rule that contact details live only in the CRM. Dropping a production column can't be undone, so I wrote the rehearsal as code: the database backstop and the drop run end to end against a twin database, and the transcript goes in the repo. Every gate came back green on 2 Nov, which clears the production step. The PII guard also learned to catch US numbers with a leading 1, which it had been missing. The rest of the weekend was content: pre-event carousels for Snowflake's Americas Expedition, AI DevCon and the week's roundup.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 260,
+          "title": "docs(S-04): fix Supabase pooler hostname format in twin-rehearsal material",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/260"
+        },
+        {
+          "repo": "pipeline",
+          "num": 259,
+          "title": "S-04 (YED-183): D1 twin rehearsal record — ALL GATES GREEN on ytfzzsxcxxbejnowmkmk",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/259"
+        },
+        {
+          "repo": "pipeline",
+          "num": 258,
+          "title": "content(aidevcon): pre-event carousel for AI DevCon NYC 2026 livestream (11/3)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/258"
+        },
+        {
+          "repo": "pipeline",
+          "num": 257,
+          "title": "content(11-02/11-03): VirtusLab + AIMLC pre-event carousels",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/257"
+        },
+        {
+          "repo": "pipeline",
+          "num": 256,
+          "title": "content(expedition): Snowflake Expedition – Americas pre-event carousels (Tech + GTM)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/256"
+        },
+        {
+          "repo": "pipeline",
+          "num": 255,
+          "title": "content(w2): session 5 pre-event briefs — Ghosts in the System, Level Up With Lovable, NYC Voice Agent Hackathon",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/255"
+        },
+        {
+          "repo": "pipeline",
+          "num": 254,
+          "title": "content(agentics-spotlight-11-04): pre-event carousel (4 slides, Arc 1)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/254"
+        }
+      ],
+      "linear": [
+        "YED-183"
+      ],
+      "metrics": {
+        "prs": 7,
+        "commits": 9,
+        "sessions": 339,
+        "tools": 385701
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "headline": "S-04 (YED-183): D1 twin-rehearsal gate — executable rehearsal for the backstop + email-drop promotion",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 253,
+          "title": "S-04 (YED-183): D1 twin-rehearsal gate — executable rehearsal for the backstop + email-drop promotion",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/253"
+        },
+        {
+          "repo": "pipeline",
+          "num": 252,
+          "title": "S-04 (YED-183): D1 — retire the person.email nulling writer, drop the legacy column",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/252"
+        },
+        {
+          "repo": "pipeline",
+          "num": 251,
+          "title": "S-04 (YED-183): R1 — report-only --ttl-report for the MI spine",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/251"
+        },
+        {
+          "repo": "pipeline",
+          "num": 250,
+          "title": "fix(s04): catch leading-1 US phone numbers in the PII guard (S-04 A2, YED-183)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/250"
+        },
+        {
+          "repo": "pipeline",
+          "num": 249,
+          "title": "S-04 (YED-279): repair pii-db-check.sql defects before backstop promotion",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/249"
+        },
+        {
+          "repo": "hub",
+          "num": 57,
+          "title": "feat(E-02): promotion — home module, room-card badge, per-read OG image, sitemap + RSS",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/57"
+        }
+      ],
+      "linear": [
+        "YED-183",
+        "YED-279"
+      ],
+      "metrics": {
+        "prs": 6,
+        "commits": 6,
+        "sessions": 45,
+        "tools": 6281
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "headline": "I loosened my own rules, and let tests do the policing",
+      "summary": "I audited the process rules from the September reset and cut the ones that slowed work without protecting anything. The size cap on CLAUDE.md became an inclusion test, Linear became the one list for open work, and the guardrails I kept are the ones on irreversible effects. To make that safe, every offline script got a selftest that pins each rejection branch, and CI runs them all on every PR. The public hub had its biggest day yet: sitemap, RSS, Open Graph images, event structured data, long reads for each room, a themes index, and a public read-only MCP server so other agents can query the rooms. For the job search I shipped /tailor-resume and a mock interviewer that scores seven dimensions and runs failure-path rounds.",
+      "curated": true,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 248,
+          "title": "E-09 (YED-258): /tailor-resume minimal template — apply the blind-pick spec",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/248"
+        },
+        {
+          "repo": "pipeline",
+          "num": 247,
+          "title": "E-09 (YED-258): /tailor-resume PR B — decided mapping, constrained rewording, PDF gate",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/247"
+        },
+        {
+          "repo": "pipeline",
+          "num": 246,
+          "title": "CI: run skill fixture tests in the selftests workflow",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/246"
+        },
+        {
+          "repo": "pipeline",
+          "num": 245,
+          "title": "E-09 (YED-220): Eric P5 — approval-loop tuning rule in pre-event-content + role-radar",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/245"
+        },
+        {
+          "repo": "pipeline",
+          "num": 244,
+          "title": "E-09 (YED-220): Eric P2 — full-description phrase gate + liveness precondition in role-radar",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/244"
+        },
+        {
+          "repo": "pipeline",
+          "num": 243,
+          "title": "E-09 (YED-220): Eric P1 — fact-before-prose + abstain-empty in outreach variants",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/243"
+        },
+        {
+          "repo": "pipeline",
+          "num": 242,
+          "title": "E-09 (YED-256): mock-interviewer skill — failure-path rounds + 7-dimension scoring",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/242"
+        },
+        {
+          "repo": "pipeline",
+          "num": 241,
+          "title": "E-09 (YED-220): Eric P3 — 11-label positive-reply taxonomy + null baseline in tag-outcome",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/241"
+        },
+        {
+          "repo": "pipeline",
+          "num": 240,
+          "title": "E-09 (YED-257): dossier commercial-depth fields + Likely Rounds and Questions",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/240"
+        },
+        {
+          "repo": "pipeline",
+          "num": 239,
+          "title": "E-09 (YED-258): /tailor-resume PR A — render path + output guard",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/239"
+        },
+        {
+          "repo": "pipeline",
+          "num": 238,
+          "title": "E-09 (YED-220): Eric P4 — variant tagging + baseline-relative verdicts",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/238"
+        }
+      ],
+      "linear": [
+        "YED-220",
+        "YED-256",
+        "YED-257",
+        "YED-258"
+      ],
+      "metrics": {
+        "prs": 11,
+        "commits": 11,
+        "sessions": 0,
+        "tools": 0
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "headline": "S-03 refs: post-merge topic snapshot + aliases for merged topics",
+      "summary": "",
+      "curated": false,
+      "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 237,
+          "title": "S-03 refs: post-merge topic snapshot + aliases for merged topics",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/237"
+        },
+        {
+          "repo": "pipeline",
+          "num": 236,
+          "title": "docs(s04): use reserved *.example TLD in regex test rows T11/T12/T16",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/236"
+        },
+        {
+          "repo": "pipeline",
+          "num": 235,
+          "title": "S-04: PII Phase 2 proposals — retention/TTL, regex set, DB backstop (YED-183)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/235"
+        },
+        {
+          "repo": "pipeline",
+          "num": 234,
+          "title": "feat: S-02 feed layer, code half (YED-251)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/234"
+        },
+        {
+          "repo": "pipeline",
+          "num": 233,
+          "title": "E-08: payload truncation check in notion_payload.py",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/233"
+        },
+        {
+          "repo": "pipeline",
+          "num": 232,
+          "title": "chore(env): document SUPABASE_API_KEY in .env.example",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/232"
+        },
+        {
+          "repo": "pipeline",
+          "num": 231,
+          "title": "S-03: reference-architecture topic layers (YED-126)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/231"
+        },
+        {
+          "repo": "pipeline",
+          "num": 230,
+          "title": "feat: E-05 X content contract — reference, voice sections, x checks, --x slide export",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/230"
+        },
+        {
+          "repo": "pipeline",
+          "num": 229,
+          "title": "YED-122: topic-intelligence health view migration (prep only, no DDL executed)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/229"
+        },
+        {
+          "repo": "pipeline",
+          "num": 228,
+          "title": "E-07: inbox_boundary selftest cases — one privacy layer per case [human review]",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/228"
+        },
+        {
+          "repo": "pipeline",
+          "num": 227,
+          "title": "E-07: scripts README — purpose, run command, selftest per script",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/227"
+        },
+        {
+          "repo": "pipeline",
+          "num": 226,
+          "title": "E-07: selftests.yml — run every offline script selftest in CI",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/226"
+        },
+        {
+          "repo": "pipeline",
+          "num": 225,
+          "title": "docs(specs): record Distribution §6 channel decision (LinkedIn, X, Hub long reads)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/225"
+        },
+        {
+          "repo": "pipeline",
+          "num": 224,
+          "title": "feat(s-01): MI graph read loop — company lens, resolver, nightly recompute, read wiring (YED-260/264/265/261/262)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/224"
+        },
+        {
+          "repo": "pipeline",
+          "num": 223,
+          "title": "feat(scripts): E-07 selftest for render_carousel.py — pure checks only, no Chrome",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/223"
+        },
+        {
+          "repo": "pipeline",
+          "num": 221,
+          "title": "feat(scripts): E-07 selftest for build_journal.py — parse and generate from a fixture repo",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/221"
+        },
+        {
+          "repo": "pipeline",
+          "num": 220,
+          "title": "feat(scripts): E-07 selftest for output_checks.py — one pass/fail input per check",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/220"
+        },
+        {
+          "repo": "pipeline",
+          "num": 219,
+          "title": "feat(scripts): E-07 selftest for notion_payload.py — pin every rejection branch",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/219"
+        },
+        {
+          "repo": "pipeline",
+          "num": 217,
+          "title": "onboarding 2026 10 30",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/217"
+        },
+        {
+          "repo": "pipeline",
+          "num": 216,
+          "title": "rules unshackle",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/216"
+        },
+        {
+          "repo": "hub",
+          "num": 56,
+          "title": "feat(E-10): resolve merged-topic aliases in the layer view",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/56"
+        },
+        {
+          "repo": "hub",
+          "num": 55,
+          "title": "feat(E-04): public Rooms MCP server at /api/mcp",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/55"
+        },
+        {
+          "repo": "hub",
+          "num": 54,
+          "title": "feat(E-10): /themes \"By layer\" view over the S-03 topic map (YED-126)",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/54"
+        },
+        {
+          "repo": "hub",
+          "num": 53,
+          "title": "feat(E-06): X surfaces on the hub — share intent links + X card metadata",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/53"
+        },
+        {
+          "repo": "hub",
+          "num": 52,
+          "title": "refactor(shared): system-map regen from live pipeline state + doc-drift trigger + env-cleanup proposal",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/52"
+        },
+        {
+          "repo": "hub",
+          "num": 51,
+          "title": "feat(E-10): hub themes — /themes index over committed themes.json",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/51"
+        },
+        {
+          "repo": "hub",
+          "num": 50,
+          "title": "design(E-02): long-form reading polish on the long-read page",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/50"
+        },
+        {
+          "repo": "hub",
+          "num": 49,
+          "title": "chore(guardrails): source-check public prose + fail check on editorial markers",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/49"
+        },
+        {
+          "repo": "hub",
+          "num": 48,
+          "title": "feat(E-02): hub long reads — schema, seed, and /rooms/<slug>/read",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/48"
+        },
+        {
+          "repo": "hub",
+          "num": 47,
+          "title": "fix(rooms): escape < in Event JSON-LD (E-01 follow-up)",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/47"
+        },
+        {
+          "repo": "hub",
+          "num": 46,
+          "title": "E-01(9): site-wide default Open Graph image",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/46"
+        },
+        {
+          "repo": "hub",
+          "num": 45,
+          "title": "E-01(8): Event structured data on room detail pages",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/45"
+        },
+        {
+          "repo": "hub",
+          "num": 44,
+          "title": "feat(app): add keyboard skip link as first focusable element in public layout",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/44"
+        },
+        {
+          "repo": "hub",
+          "num": 43,
+          "title": "feat(app): add robots.txt allowing all but /ops, pointing to the sitemap",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/43"
+        },
+        {
+          "repo": "hub",
+          "num": 42,
+          "title": "feat(app): add sitemap covering static routes and every room slug",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/42"
+        },
+        {
+          "repo": "hub",
+          "num": 41,
+          "title": "feat(app): add metadata to Architecture and Build Arcs",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/41"
+        },
+        {
+          "repo": "hub",
+          "num": 40,
+          "title": "feat(app): add metadata to Work, Journal, and Changelog",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/40"
+        },
+        {
+          "repo": "hub",
+          "num": 39,
+          "title": "feat(feed): static RSS 2.0 feed at /feed.xml (E-03)",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/39"
+        },
+        {
+          "repo": "hub",
+          "num": 38,
+          "title": "feat(app): add metadata to Home and About",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/38"
+        },
+        {
+          "repo": "hub",
+          "num": 37,
+          "title": "feat(builds): add public /builds page; remove /ops/content-performance (E-03)",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/37"
+        },
+        {
+          "repo": "hub",
+          "num": 36,
+          "title": "feat(app): add root 404 page using existing header/footer and site tokens",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/36"
+        },
+        {
+          "repo": "hub",
+          "num": 34,
+          "title": "Add .obvious onboarding contract (local-dev skill, codebase map, config)",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/34"
+        }
+      ],
+      "linear": [
+        "YED-122",
+        "YED-126",
+        "YED-183",
+        "YED-251",
+        "YED-260"
+      ],
+      "metrics": {
+        "prs": 42,
+        "commits": 49,
+        "sessions": 165,
+        "tools": 111674
+      }
+    },
     {
       "date": "2026-10-24",
       "headline": "I graded my own AI checker, then made the one Notion writer prove itself against the real thing",
@@ -49,14 +2118,20 @@
           "num": 209,
           "title": "gap only hedges",
           "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/209"
+        },
+        {
+          "repo": "pipeline",
+          "num": 208,
+          "title": "company dossier lens",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/208"
         }
       ],
       "linear": [],
       "metrics": {
-        "prs": 7,
-        "commits": 14,
-        "sessions": 7,
-        "tools": 301
+        "prs": 8,
+        "commits": 18,
+        "sessions": 192,
+        "tools": 37541
       }
     },
     {
@@ -69,8 +2144,8 @@
       "metrics": {
         "prs": 0,
         "commits": 3,
-        "sessions": 85,
-        "tools": 10694
+        "sessions": 91,
+        "tools": 12223
       }
     },
     {
@@ -89,7 +2164,7 @@
       "linear": [],
       "metrics": {
         "prs": 1,
-        "commits": 1,
+        "commits": 2,
         "sessions": 0,
         "tools": 0
       }
