@@ -63,7 +63,7 @@ export const JOURNAL_FIGURES_C = {
       { ...n("laptop", "laptop", { kind: "pill" }), x: 0, y: 30 },
       { ...n("mini", "Mac mini", { kind: "pill", sub: "always-on job runner" }), x: 100, y: 30 },
       { ...n("inbox", "inbox", { kind: "store", sub: "the mini's notes" }), x: 68, y: 92 },
-      { ...n("decide", "I decide what to promote", { accent: true }), x: 30, y: 92 },
+      { ...n("decide", "clear cases promoted automatically", { accent: true, sub: "the rest come to me" }), x: 30, y: 92 },
       { ...n("parity", "daily parity check + /freshen: how stale is this session?", { kind: "note" }), x: 50, y: 0 },
     ],
     edges: [
@@ -73,7 +73,7 @@ export const JOURNAL_FIGURES_C = {
       { from: "decide", to: "laptop", label: "promote" },
     ],
     caption:
-      "Sync runs one way. Private inputs and memory go from the laptop to the Mac mini. The mini's notes come back only through an inbox where I decide what to promote, because continuous two-way sync is the failure people kept reporting. A daily parity check and /freshen tell any session how stale it is.",
+      "Sync runs one way. Private inputs and memory go from the laptop to the Mac mini. The mini's notes come back only through an inbox: a reviewer promotes the clear cases automatically when it is at least 80% confident, and the rest come to me, because continuous two-way sync is the failure people kept reporting. A daily parity check and /freshen tell any session how stale it is.",
   },
 
   "pii-tiers": {
