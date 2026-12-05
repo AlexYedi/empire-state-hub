@@ -1,0 +1,93 @@
+{
+  "slug": "stack-radar",
+  "title": "Stack radar",
+  "kind": "sub-project",
+  "parent": "software-factory",
+  "status": "active",
+  "health": "on-track",
+  "tagline": "A weekly scan of the tools, models and practices we run on, turned into adopt, remove and fix proposals for the factory.",
+  "phase": "Designed and filed; v0 build next",
+  "owner": "Alex Yedibalian + Claude Code",
+  "started": "2026-12-05",
+  "target": "2026-12-14",
+  "updated": "2026-12-05",
+  "bottomLine": "Nothing reviewed our own stack for change, so new capabilities and deprecations were found by accident. The design reuses parts already running: the feed collector, the theme-sweep agent, the weekly runner job and the three-model council. It continues the one-off Claude capability audit as a standing loop.",
+  "healthReason": "Designed on proven parts, with no dependency on the factory decisions.",
+  "why": "Claude, Gemini and Codex, and the tools around them, ship changes almost weekly. Workarounds written for an old limit outlive it, and new capabilities go unused until someone stumbles on them.",
+  "mission": "Generate the watchlist from what we actually run (connectors, plugins, CLI versions on both machines, CI actions, models). Fetch changelogs and releases daily with no model calls. Triage weekly into adopt, remove, fix, practice or noise, mapped to the factory's components and open gaps. Sweep agentic-engineering themes to find tools we don't use yet. Review the month with all three model families.",
+  "destination": "A weekly digest runs without anyone starting it, and one full cycle has shipped at least one adopt or remove.",
+  "showcase": [
+    "Treating the AI stack as a moving dependency, watched on a schedule rather than by accident",
+    "Remove as the most valuable verdict: retiring our own workarounds when a vendor ships the capability",
+    "One fetch, three consumers: factory proposals, the intelligence graph and build-in-public posts",
+    "Three model families judging the month, so no vendor's model reviews its own news alone"
+  ],
+  "milestones": [
+    {
+      "title": "Design and issue filed",
+      "status": "done",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "v0: generated watchlist, daily fetch, weekly triage and digest",
+      "status": "next",
+      "date": "2026-12-14",
+      "hill": "downhill"
+    },
+    {
+      "title": "Discovery sweep on agentic-engineering themes",
+      "status": "later"
+    },
+    {
+      "title": "Monthly three-model state-of-the-stack review",
+      "status": "later"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Stack changes found by a scheduled scan",
+      "baseline": "0: every change so far was found by accident",
+      "current": "0",
+      "target": "A weekly scan, with at least one adopt or remove shipped from its first cycle",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Stack radar digests"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-05",
+      "decision": "The radar proposes; it doesn't open tracker issues on its own.",
+      "why": "Automated alerts into the tracker were declined in September. Approved items become issues or pull requests in a working session."
+    }
+  ],
+  "risks": [
+    {
+      "risk": "The first digests are noisy and get ignored.",
+      "mitigation": "Triage classes are fixed and every item maps to a named gap; tune after two cycles."
+    }
+  ],
+  "nextSteps": [
+    {
+      "action": "Build v0 and publish the first weekly digest",
+      "owner": "Claude Code",
+      "due": "2026-12-14"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-05",
+      "text": "Filed after a tool change was found by accident. Successor to the one-off Claude capability audit."
+    }
+  ],
+  "tracking": [
+    "YED-566"
+  ],
+  "stack": [
+    "Claude Code",
+    "GitHub Actions",
+    "Mac mini runner",
+    "Supabase"
+  ]
+}

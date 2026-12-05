@@ -10,19 +10,19 @@
   "started": "2026-12-05",
   "target": "2026-12-22",
   "updated": "2026-12-05",
-  "bottomLine": "Five talks on software factories were used as a yardstick, and the system scores Level 2–3 on their 0–6 ladder, with some Level 5 parts. The gate exists but is not the road to main: 86 of 110 merges since 13 November had no approving review. A three-model council agreed on the order: prove one recoverable delivery end to end before building more platform. Five decisions gate the next two weeks.",
+  "bottomLine": "Five talks on software factories were used as a yardstick, and the system scores Level 2–3 on their 0–6 ladder, with some Level 5 parts. The gate exists but is not the road to main: 86 of 110 merges since 13 November had no approving review. A three-model council reviewed the draft roadmap and agreed on the order: prove one recoverable delivery end to end before building more platform. Five decisions gate the next two weeks.",
   "healthReason": "At risk until the five roadmap decisions are made. Day 0 has a hard date: the gate's evidence must be archived before 13 December.",
   "pathToGreen": "Decisions made by 8 December, Day 0 merged by 10 December, and one tracer delivery through the gate by 12 December.",
   "why": "Agents write most of the code here, and one person reviews it. A factory only earns trust if every change takes the same checked road, leaves a record, and can be undone the same way. Today most changes take a shortcut, so the review layer carries little weight.",
-  "mission": "Agents author as their own identity so the gate becomes the real path to main, with the CI workflows pinned and least-privilege. Then one scoped issue goes all the way through: agent-written PR, verified where no secrets live, summarised, merged by Alex, deploy recorded, and recoverable. Then repeat use, then dispatch from a tracker label on the always-on runner. A stack radar watches the tools and models underneath for changes.",
+  "mission": "Agents author as their own identity so the gate becomes the real path to main, with the CI workflows pinned and least-privilege. Then one scoped issue goes all the way through: agent-written PR, verified where no secrets live, summarised, merged by Alex, deploy recorded, and recoverable. Then repeat use, then dispatch from a tracker label on the always-on runner. The stack radar sub-project watches the tools and models underneath for changes.",
   "destination": "The production floor: a scoped issue becomes an agent-authored PR, is verified away from secrets, summarised, merged by Alex, deployed with the commit recorded, and recoverable down the same road. An interrupted run resumes without Alex relaying state.",
-  "expectedImpact": "Review effort goes where risk is, and nothing reaches main without a record. Measured by the share of merges that pass through the gate with an approving review (baseline: 24 of 110 since 13 November, 0 of 17 in the week to 5 December) and the count of deliveries that are traceable end to end (baseline 0). The radar's measure is the share of stack changes found by a scan rather than by accident (baseline: all by accident).",
+  "expectedImpact": "Review effort goes where risk is, and nothing reaches main without a record. Measured by the share of merges that pass through the gate with an approving review (baseline: 24 of 110 since 13 November, 0 of 17 in the week to 5 December) and the count of deliveries that are traceable end to end (baseline 0).",
   "showcase": [
     "Benchmarking our own system against five practitioner talks and a 0–6 maturity ladder, and reporting the unflattering number",
     "Choosing a tracer delivery over platform building: prove one real change end to end before adding parts",
-    "Least-privilege CI: pinned actions, named secrets, a separate unprivileged user for the builder",
-    "A sensor for outside change (the stack radar) feeding the same improvement loop as internal traces",
-    "Three models reviewing the roadmap blind, then each other, with the transcript kept verbatim"
+    "Drawing factory boundaries by what ships, how it's checked and how it's released, not by team or job to be done",
+    "Eval ownership: agents propose evals and failures are mined into new cases, but no agent edits the grader of its own work",
+    "Least-privilege CI: pinned actions, named secrets, grading files in the strictest review tier, a separate user for the builder"
   ],
   "milestones": [
     {
@@ -32,13 +32,13 @@
       "note": "Level 2–3 overall on the talks' 0–6 ladder, with Level 5 parts. Tools inventoried, including paid options."
     },
     {
-      "title": "Roadmap v1 written and reviewed by a three-model council",
+      "title": "Roadmap drafted, reviewed by a three-model council, and revised to v1",
       "status": "done",
       "date": "2026-12-05",
-      "note": "All three seats converged on proving one recoverable delivery before building platform pieces."
+      "note": "All three seats converged on proving one recoverable delivery before building platform pieces. The seats reviewed the draft; v1 is the merge of their critiques."
     },
     {
-      "title": "Day 0: gate evidence archived, CI actions pinned, policy documents moved to the strictest review tier",
+      "title": "Day 0: gate evidence archived, CI actions pinned, policy and grading files moved to the strictest review tier",
       "status": "next",
       "date": "2026-12-10",
       "hill": "downhill"
@@ -53,7 +53,8 @@
     {
       "title": "Milestone 2: repeated use down the same road; gate read-out",
       "status": "later",
-      "date": "2026-12-17"
+      "date": "2026-12-17",
+      "note": "Includes a lint ratchet. A codebase baseline (project setup, one test runner, splitting the largest files) is proposed for the same milestone."
     },
     {
       "title": "Milestone 3: dispatch from a tracker label on the runner, under a separate user, with interrupted-run recovery",
@@ -61,9 +62,9 @@
       "date": "2026-12-22"
     },
     {
-      "title": "Stack radar v0: weekly scan of the tools and models we run on",
+      "title": "Eval ownership: failures mined into regression cases; each case must tell good output from bad; a ratchet protects existing tests",
       "status": "later",
-      "date": "2026-12-14"
+      "note": "Lands with the own-task benchmark, after the Milestone 2 read-out shows which failures are real."
     }
   ],
   "metrics": [
@@ -87,16 +88,6 @@
       "source": {
         "label": "Factory run records"
       }
-    },
-    {
-      "label": "Stack changes found by a scheduled scan",
-      "baseline": "0: every change so far was found by accident",
-      "current": "0",
-      "target": "A weekly scan, with at least one adopt or remove shipped from its first cycle",
-      "asOf": "2026-12-05",
-      "source": {
-        "label": "Stack radar digests"
-      }
     }
   ],
   "decisions": [
@@ -108,7 +99,17 @@
     {
       "date": "2026-12-05",
       "decision": "No Perplexity in the research stack.",
-      "why": "Existing search and research agents cover the need; nothing new to pay for or maintain."
+      "why": "Its MCP bills per API call and can't use the consumer Pro plan; existing search and research agents cover the need."
+    },
+    {
+      "date": "2026-12-05",
+      "decision": "Two factories, drawn around what ships: Software (each repo a surface, the factory's own repo included) and Content. Research is a stage that feeds both, not a factory.",
+      "why": "A factory boundary falls where the artifact, its checks and its release path change. Observability, evals and security are layers every factory shares."
+    },
+    {
+      "date": "2026-12-05",
+      "decision": "Agents may propose evals, and failures are mined into candidate cases automatically, but the agent doing the work never writes or edits what grades it. Eval and rubric files sit in the strictest review tier.",
+      "why": "An agent that can edit its own grader passes by weakening it. Keeping the worker and the grader apart is what keeps evals measuring quality."
     }
   ],
   "open": [
@@ -151,20 +152,24 @@
       "action": "Run the tracer delivery through the gate",
       "owner": "Claude Code",
       "due": "2026-12-12"
-    },
-    {
-      "action": "Stack radar v0 spec and first weekly digest",
-      "owner": "Claude Code",
-      "due": "2026-12-14"
     }
   ],
   "log": [
     {
       "date": "2026-12-05",
+      "text": "Factory boundaries and shared layers defined; eval ownership rule added; grading files found at a lower review tier and scheduled for Day 0; stack radar split into its own sub-project."
+    },
+    {
+      "date": "2026-12-05",
       "text": "Track opened. Five factory talks used as a yardstick; roadmap v1 written and reviewed by three models; five gating decisions sent to Alex. Stack radar filed after a tool change was found by accident."
     }
   ],
-  "links": [],
+  "links": [
+    {
+      "label": "Latent Space: The 2026 Software Factory Infra Stack (Zach Lloyd, Warp)",
+      "url": "https://www.youtube.com/watch?v=LL0YmlyBKSU"
+    }
+  ],
   "tracking": [
     "YED-559",
     "YED-560",
@@ -173,7 +178,6 @@
     "YED-563",
     "YED-564",
     "YED-565",
-    "YED-566",
     "YED-516"
   ],
   "stack": [
