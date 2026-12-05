@@ -2,7 +2,7 @@
 
 import { useLens } from "@/components/lens-provider";
 import JOURNAL from "@/data/build-journal.json";
-import { journalFigures } from "@/data/diagrams";
+import { journalFigures, journalPatternLinks, journalPatterns } from "@/data/diagrams";
 import { Figure } from "@/components/diagram/figure";
 
 type Shipped = { repo: string; num: number; title: string; url: string };
@@ -56,9 +56,23 @@ export default function JournalPage() {
         generated {new Date(JOURNAL.generated_at).toISOString().slice(0, 10)} · since {JOURNAL.since}
       </p>
 
+      <section aria-labelledby="patterns" className="mt-12">
+        <h2 id="patterns" className="font-mono text-xs uppercase tracking-widest text-muted">
+          Patterns across the journal
+        </h2>
+        {journalPatterns().map((p) => (
+          <div key={p.id} id={p.anchor} className="mt-6 scroll-mt-24">
+            <h3 className={ed ? "font-display text-lg tracking-tight" : "text-sm font-semibold tracking-tight"}>
+              {p.title}
+            </h3>
+            <Figure id={p.id} spec={p.spec} />
+          </div>
+        ))}
+      </section>
+
       <ol className="mt-14 space-y-12 border-l border-border pl-6">
         {entries.map((e) => (
-          <li key={e.date} className="relative">
+          <li key={e.date} id={`day-${e.date}`} className="relative scroll-mt-24">
             <span className="absolute -left-[27px] top-1.5 h-2 w-2 rounded-full bg-accent" />
             <div className="flex items-baseline gap-3">
               <time className="font-mono text-[11px] uppercase tracking-widest text-muted">
@@ -92,6 +106,17 @@ export default function JournalPage() {
             {journalFigures(e.date).map((f) => (
               <Figure key={f.id} id={f.id} spec={f.spec} />
             ))}
+
+            {journalPatternLinks(e.date).length > 0 && (
+              <p className="mt-3 flex flex-wrap gap-x-3 gap-y-1 font-mono text-[11px] text-muted">
+                <span>Part of:</span>
+                {journalPatternLinks(e.date).map((l) => (
+                  <a key={l.href} href={l.href} className="text-accent hover:underline focus-visible:underline focus-visible:outline-none">
+                    {l.label}
+                  </a>
+                ))}
+              </p>
+            )}
 
             {e.shipped.length > 0 && (
               <ul className="mt-4 space-y-1.5">
