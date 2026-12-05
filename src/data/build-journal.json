@@ -1,13 +1,151 @@
 {
-  "generated_at": "2026-12-05T09:35:09Z",
+  "generated_at": "2026-12-05T19:50:21Z",
   "since": "2026-07-01",
   "entries": [
     {
       "date": "2026-12-05",
-      "headline": "journal: 12 new figures, a chart type, a table type and a step-through (Aug–Dec entries)",
-      "summary": "",
-      "curated": false,
+      "headline": "I gave the pipeline read-only access to my inbox, then moved its output out of Linear after one live run",
+      "summary": "Newsletters and recruiter mail were arriving faster than I read them, so I built an email channel on the Mac mini (ADR-18): a read-only Gmail token, code filters that run before any model sees a message, and a reader with no tools whose output code checks before anything is written. The first live run took 170 new emails; code dropped 154 (CI, marketing, personal, event invites, job alerts) and the reader handled 16, against a baseline of all 170 for me to sort by hand. Setup surfaced three faults: a From-line parse that gave different answers on different Python versions (unacceptable in a privacy filter), missing root certificates in python.org's macOS Python, and a Google app still in Testing mode. Then the run put pings and a daily card into Linear, and I saw that a to-do list is the wrong place for news. I paused the jobs and decided that news comes to me as Slack DMs at 06:30, 12:00 and 17:00, with an emoji reaction as feedback, and that job-search mail becomes HubSpot tasks. Still open: the delivery rebuild (YED-584).",
+      "curated": true,
       "shipped": [
+        {
+          "repo": "pipeline",
+          "num": 481,
+          "title": "yed 576",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/481"
+        },
+        {
+          "repo": "pipeline",
+          "num": 480,
+          "title": "yed 577",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/480"
+        },
+        {
+          "repo": "pipeline",
+          "num": 479,
+          "title": "factory-tests: show why a check failed, and fail if checks go missing (YED-561)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/479"
+        },
+        {
+          "repo": "pipeline",
+          "num": 478,
+          "title": "factory: policy docs and mini-run scripts to T2, plus a CODEOWNERS/tiers agreement test (YED-560 D3+D4)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/478"
+        },
+        {
+          "repo": "pipeline",
+          "num": 477,
+          "title": "yed 567 graph wiring",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/477"
+        },
+        {
+          "repo": "pipeline",
+          "num": 476,
+          "title": "feat(YED-571): email channel, slice one: hiring + newsletters (ADR-18)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/476"
+        },
+        {
+          "repo": "pipeline",
+          "num": 475,
+          "title": "fix(YED-572): hybrid graph search survives long query text; failures are loud",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/475"
+        },
+        {
+          "repo": "pipeline",
+          "num": 474,
+          "title": "feat(YED-567): retrieve.py --ask (question search: rooms vs web, speakers, coverage) + semantic rank fix",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/474"
+        },
+        {
+          "repo": "pipeline",
+          "num": 473,
+          "title": "fix(YED-302): carousel probe fails on content colliding with the pinned footer",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/473"
+        },
+        {
+          "repo": "pipeline",
+          "num": 472,
+          "title": "fix(YED-292): stated-or-unstated pronouns field; drafts don't infer pronouns",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/472"
+        },
+        {
+          "repo": "pipeline",
+          "num": 471,
+          "title": "fix(YED-442): the Monday brief says when its inputs are stale (11/16 sync failure)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/471"
+        },
+        {
+          "repo": "pipeline",
+          "num": 470,
+          "title": "journal: evidence packs and a decision-record checker for the reasoning rewrite",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/470"
+        },
+        {
+          "repo": "pipeline",
+          "num": 469,
+          "title": "chore(YED-321): re-baseline PII guard F2 counts after the 12/05 hand-check (0 real phones)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/469"
+        },
+        {
+          "repo": "pipeline",
+          "num": 468,
+          "title": "docs(YED-351): output-evaluator calibration stated from the raw labels, with baseline",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/468"
+        },
+        {
+          "repo": "pipeline",
+          "num": 467,
+          "title": "fix(YED-470, YED-346): check-writers skips worktree copies, catches raw writes without rest/v1",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/467"
+        },
+        {
+          "repo": "pipeline",
+          "num": 466,
+          "title": "fix(YED-542): close-check never prints PASS when a required check errored",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/466"
+        },
+        {
+          "repo": "pipeline",
+          "num": 465,
+          "title": "journal: correct 13 statements the record contradicts; simple past instead of \"I'd\"",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/465"
+        },
+        {
+          "repo": "pipeline",
+          "num": 464,
+          "title": "style: Alex's four example posts reach the editors (YED-548)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/464"
+        },
+        {
+          "repo": "pipeline",
+          "num": 463,
+          "title": "content: Learn-More set back in the first comment (D6); secondary posts get a full rank (D7); Step 5.6 ledger setup (G8)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/463"
+        },
+        {
+          "repo": "pipeline",
+          "num": 448,
+          "title": "content(12/01): Build Without Breaking pre-event carousel (5 slides, 4:5)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/448"
+        },
+        {
+          "repo": "pipeline",
+          "num": 446,
+          "title": "feat(YED-530): event-day inbox refresh + newsletter → public-claim path (ADR-17)",
+          "url": "https://github.com/AlexYedi/Empire_State_Events_Pipeline_Take_3/pull/446"
+        },
+        {
+          "repo": "hub",
+          "num": 85,
+          "title": "journal: render rewritten entries (lead, labelled sections, Found afterwards) and a Key decisions strip",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/85"
+        },
+        {
+          "repo": "hub",
+          "num": 83,
+          "title": "journal: corrections the record contradicts, simple past, regenerate through 5 Dec",
+          "url": "https://github.com/AlexYedi/empire-state-hub/pull/83"
+        },
         {
           "repo": "hub",
           "num": 81,
@@ -15,12 +153,30 @@
           "url": "https://github.com/AlexYedi/empire-state-hub/pull/81"
         }
       ],
-      "linear": [],
+      "linear": [
+        "YED-292",
+        "YED-302",
+        "YED-321",
+        "YED-346",
+        "YED-351",
+        "YED-442",
+        "YED-470",
+        "YED-530",
+        "YED-542",
+        "YED-548",
+        "YED-560",
+        "YED-561",
+        "YED-567",
+        "YED-571",
+        "YED-572",
+        "YED-576",
+        "YED-577"
+      ],
       "metrics": {
-        "prs": 1,
-        "commits": 3,
-        "sessions": 29,
-        "tools": 3002
+        "prs": 24,
+        "commits": 26,
+        "sessions": 132,
+        "tools": 12383
       }
     },
     {
@@ -85,8 +241,8 @@
       "metrics": {
         "prs": 8,
         "commits": 9,
-        "sessions": 56,
-        "tools": 7655
+        "sessions": 91,
+        "tools": 22787
       }
     },
     {
@@ -330,8 +486,8 @@
       "metrics": {
         "prs": 10,
         "commits": 10,
-        "sessions": 0,
-        "tools": 0
+        "sessions": 113,
+        "tools": 84858
       }
     },
     {
@@ -387,8 +543,8 @@
       "metrics": {
         "prs": 6,
         "commits": 6,
-        "sessions": 85,
-        "tools": 13135
+        "sessions": 95,
+        "tools": 13148
       }
     },
     {
@@ -506,8 +662,8 @@
       "metrics": {
         "prs": 15,
         "commits": 15,
-        "sessions": 2,
-        "tools": 1
+        "sessions": 3,
+        "tools": 2
       }
     },
     {
@@ -686,8 +842,8 @@
       "metrics": {
         "prs": 24,
         "commits": 24,
-        "sessions": 2,
-        "tools": 34
+        "sessions": 97,
+        "tools": 61283
       }
     },
     {
@@ -759,8 +915,8 @@
       "metrics": {
         "prs": 9,
         "commits": 9,
-        "sessions": 18,
-        "tools": 1487
+        "sessions": 150,
+        "tools": 116771
       }
     },
     {
