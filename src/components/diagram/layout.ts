@@ -200,8 +200,11 @@ function layoutFlow(spec: FlowSpec): Scene {
     byId.set(n.id, n);
     colOf.set(n.id, col);
   };
-  const edgeOf = (a: Sized, b: Sized, f: typeof horizontal) =>
-    f(byId.get(a.node.id)!, byId.get(b.node.id)!, opts(a.node, b.node));
+  const edgeOf = (a: Sized, b: Sized, f: typeof horizontal) => ({
+    ...f(byId.get(a.node.id)!, byId.get(b.node.id)!, opts(a.node, b.node)),
+    from: a.node.id,
+    to: b.node.id,
+  });
 
   let w: number;
   let h: number;
@@ -422,7 +425,8 @@ function layoutGraph(spec: GraphSpec): Scene {
     const b = byId.get(e.to);
     if (!a || !b) throw new Error(`diagram: edge ${key(e.from, e.to)} names an unknown node`);
     const twoWay = present.has(key(e.to, e.from));
-    return direct(a, b, { label: e.label, dashed: e.dashed || b.kind === "ghost", accent: e.accent }, twoWay ? 16 : 0);
+    const edge = direct(a, b, { label: e.label, dashed: e.dashed || b.kind === "ghost", accent: e.accent }, twoWay ? 16 : 0);
+    return { ...edge, from: e.from, to: e.to };
   });
   return { w: W, h: H, nodes, edges, groups: [], panels: [] };
 }

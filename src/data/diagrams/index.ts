@@ -8,6 +8,8 @@ import { HISTORY_FIGURES } from "./changelog-history";
 import { RECENT_FIGURES } from "./changelog-recent";
 import { JOURNAL_FIGURES_A } from "./journal-a";
 import { JOURNAL_FIGURES_B } from "./journal-b";
+import { JOURNAL_FIGURES_C } from "./journal-c";
+import { JOURNAL_PATTERNS } from "./journal-patterns";
 import { SYSTEM_FIGURES } from "./system";
 
 export const FIGURES = {
@@ -18,6 +20,8 @@ export const FIGURES = {
   ...HISTORY_FIGURES,
   ...JOURNAL_FIGURES_A,
   ...JOURNAL_FIGURES_B,
+  ...JOURNAL_FIGURES_C,
+  ...JOURNAL_PATTERNS,
 } satisfies Record<string, DiagramSpec>;
 
 export type FigureId = keyof typeof FIGURES;
@@ -59,6 +63,18 @@ const CHANGELOG: Record<string, FigureId> = {
  * mechanism to draw; 07-22 is the same dual-judge ship as 07-21, drawn once there.
  */
 const JOURNAL: Record<string, FigureId[]> = {
+  "2026-12-02": ["content-council"],
+  "2026-11-26": ["notion-readback"],
+  "2026-11-22": ["claim-traceability"],
+  "2026-11-20": ["claim-traceability"],
+  "2026-11-18": ["one-way-sync"],
+  "2026-11-11": ["lethal-trifecta"],
+  "2026-11-05": ["claims-linked"],
+  "2026-10-21": ["recording-to-posts"],
+  "2026-09-28": ["governance-pile"],
+  "2026-09-24": ["ab-to-repair"],
+  "2026-09-13": ["pii-tiers"],
+  "2026-08-12": ["correction-seam"],
   "2026-09-12": ["sessions-not-branches", "graph-watches", "batch-tiering"],
   "2026-09-11": ["event-post-arc", "kb-retrieval"],
   "2026-09-09": ["table-set"],
@@ -96,4 +112,46 @@ export function arcFigure(arcId: string): Placed | null {
 
 export function pageFigure(scope: string, figure: FigureId): Placed {
   return place(scope, figure);
+}
+
+/** Figures spanning several days: drawn once at the top of the journal, linked from each day they cite. */
+export const JOURNAL_PATTERN_LIST: { id: FigureId; title: string }[] = [
+  { id: "rule-to-code", title: "A rule on paper, replaced by a check that runs" },
+  { id: "null-baselines", title: "Every metric against doing nothing" },
+  { id: "judging-arc", title: "How I use other models to check my work" },
+];
+
+const PATTERN_DAYS: Record<string, FigureId[]> = {
+  "2026-07-22": ["rule-to-code", "judging-arc"],
+  "2026-09-15": ["rule-to-code"],
+  "2026-09-20": ["judging-arc"],
+  "2026-09-21": ["null-baselines"],
+  "2026-09-23": ["rule-to-code"],
+  "2026-09-28": ["judging-arc"],
+  "2026-10-16": ["rule-to-code"],
+  "2026-10-24": ["null-baselines"],
+  "2026-11-08": ["rule-to-code"],
+  "2026-11-11": ["null-baselines"],
+  "2026-11-26": ["rule-to-code"],
+  "2026-12-02": ["judging-arc"],
+};
+
+/** Same-page links from a day to another day's figure (the A/B repair spans three days). */
+const SEE_DAY: Record<string, { date: string; label: string }> = {
+  "2026-09-20": { date: "2026-09-24", label: "Blind A/B to repair (24 Sep)" },
+  "2026-09-25": { date: "2026-09-24", label: "Blind A/B to repair (24 Sep)" },
+};
+
+export function journalPatternLinks(date: string): { href: string; label: string }[] {
+  const pats = (PATTERN_DAYS[date] ?? []).map((id) => ({
+    href: `#pattern-${id}`,
+    label: `${JOURNAL_PATTERN_LIST.find((p) => p.id === id)!.title} ↑`,
+  }));
+  const see = SEE_DAY[date];
+  // Entries run newest first, so a later date sits above.
+  return see ? [...pats, { href: `#day-${see.date}`, label: `${see.label} ${see.date > date ? "↑" : "↓"}` }] : pats;
+}
+
+export function journalPatterns(): (Placed & { title: string; anchor: string })[] {
+  return JOURNAL_PATTERN_LIST.map((p) => ({ ...place("pattern", p.id), title: p.title, anchor: `pattern-${p.id}` }));
 }

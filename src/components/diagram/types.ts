@@ -95,9 +95,34 @@ export type CompareSpec = {
   right: { title: string; spec: LeafSpec };
 };
 
-export type DiagramSpec = (LeafSpec | CompareSpec) & {
+/** Small multiples of paired values. Each panel has its own scale, so mixed units never share an axis. */
+export type BarsSpec = {
+  type: "bars";
+  panels: {
+    title: string;
+    bars: { label: string; value: number; display?: string; accent?: boolean; muted?: boolean }[];
+    max?: number; // scale ceiling; defaults to the largest value
+    note?: string; // one-line verdict under the panel
+  }[];
+};
+
+/** A table of rows; a cell's `href` links it (e.g. to a journal day). */
+export type TableSpec = {
+  type: "table";
+  columns: string[];
+  rows: { label: string; href?: string; text: string }[][];
+};
+
+/** Optional step-through: each step lights its nodes (plus `always`); edges light when both ends do. */
+export type StepTrace = {
+  always?: string[];
+  steps: { label: string; nodes: string[] }[];
+};
+
+export type DiagramSpec = (LeafSpec | CompareSpec | BarsSpec | TableSpec) & {
   caption: string; // the one claim the figure makes
   alt?: string; // accessible name; defaults to the caption
+  trace?: StepTrace; // leaf specs only; the full figure is the resting state
 };
 
 // --- The resolved scene every archetype lays out into. The renderer only knows this. ---
@@ -117,6 +142,8 @@ export type SceneNode = {
 
 export type SceneEdge = {
   d: string;
+  from?: string;
+  to?: string;
   accent: boolean;
   dashed: boolean;
   label?: string;
