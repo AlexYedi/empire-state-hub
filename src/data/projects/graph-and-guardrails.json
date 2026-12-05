@@ -4,15 +4,15 @@
   "kind": "project",
   "status": "active",
   "health": "at-risk",
-  "tagline": "Close open privacy and security items first, land the graph work already in flight, get the scheduled jobs green, then hold steady until January.",
-  "phase": "Step 1 of 4 done: privacy triage complete; runner and health check next",
+  "tagline": "Privacy and security first, then a graph that research and briefs can trust: sourced claims, scheduled jobs, and honest numbers on what works.",
+  "phase": "Exposures down to 1; runner on 7 jobs; quote pipeline landed; insight layer parked",
   "owner": "Alex Yedibalian + Claude Code",
   "started": "2026-11-18",
   "target": "2026-12-11",
-  "updated": "2026-11-18",
-  "bottomLine": "The first pass is done. All 14 open privacy items are classified: 3 are live exposures and 11 are hardening. One exposure needs the hosting provider to act, and that request is filed. The other two share one guard fix. The scheduled sweep's 18 November crash is fixed and waiting for review. The red health check has three separate causes, none in the computed numbers: two are checks that could never pass, and one is a scheduled job that has failed since a secret was moved.",
-  "healthReason": "Still at risk: the three exposures stay open until the provider acts and the guard fix lands, and the health check stays red until its checks are rescoped.",
-  "pathToGreen": "On track once the sweep fix merges, the guard fix lands, the health-check scopes are corrected and the provider confirms its removal. All due 25 November.",
+  "updated": "2026-12-05",
+  "bottomLine": "Two of the three live exposures are closed by one guard fix; the third waits on the hosting provider. The runner is back, with 7 scheduled jobs whose last runs exited cleanly, including the daily market sweep. Claim review is applied: 8,570 approved, 73 rejected, 2,370 still candidates. Quotes are now fetched by code. The insight layer is parked: 36% of its premises were grounded, below a 50% go line.",
+  "healthReason": "At risk: one exposure has been open since September (provider request), 853 doubtful claims can still reach briefs, and a bug stored one brief under an empty reference.",
+  "pathToGreen": "Doubtful claims filtered out of briefs, the empty-reference bug fixed with a guard, and the provider confirms removal.",
   "why": "The intelligence graph is the longest-lived asset here: an expanding record of the AI market built from events and public sources. The work outran review, so the next month is about landing it safely rather than widening it.",
   "mission": "Classify every open privacy item as an exposure or hardening; close the exposures; get the runner and health checks green with three scheduled jobs; finish the graph wiring already in flight with real consumers; then stop adding scope until January.",
   "destination": "On 25 November no exposure-class item is open. On 11 December graph v2 is merged, health checks are green, the runner runs three jobs, and the hardening batch is in. From 12 December to 4 January the track is maintenance only.",
@@ -29,25 +29,29 @@
       "note": "14 items: 3 live exposures, 11 hardening. Each has an evidence comment. The required human review of the guard file change is ready, with its self-test passing all 155 cases."
     },
     {
-      "title": "Every exposure closed; runner back on three scheduled jobs; health checks green",
+      "title": "Exposures closed; runner back on scheduled jobs",
       "status": "active",
-      "date": "2026-11-25",
-      "hill": "downhill"
+      "date": "2026-12-12",
+      "hill": "downhill",
+      "note": "Guard fix for disguised contacts merged 22 November (2 of 3 closed). The runner runs 7 jobs. The last exposure waits on the hosting provider."
     },
     {
       "title": "Claude capability audit closed as shipped",
+      "status": "done",
+      "date": "2026-12-04",
+      "note": "Closed: the last condition held when the model-driven sweep ran on schedule."
+    },
+    {
+      "title": "Quote pipeline landed; claim review policy applied",
+      "status": "done",
+      "date": "2026-11-22",
+      "note": "Code fetches each cited page and a no-tools agent copies the quotes. A/B on one event: blind precision 18/20 vs 13/20; re-measured on the next live run. The insight layer was parked at 36% grounding against a 50% go line."
+    },
+    {
+      "title": "Doubtful claims kept out of briefs; empty-reference guard",
       "status": "next",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Graph v2 wiring finished with the Monday Market Brief as a consumer; claim review policy applied; hardening batch merged",
-      "status": "later",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Maintenance only: no new lanes, sources or factory features",
-      "status": "later",
-      "date": "2027-01-04"
+      "date": "2026-12-12",
+      "hill": "uphill"
     },
     {
       "title": "January queue reviewed and ranked",
@@ -57,53 +61,65 @@
   ],
   "metrics": [
     {
-      "label": "Scheduled jobs running on the always-on runner",
-      "baseline": "0: the runner is logged out",
-      "current": "0 of 3",
-      "target": "3 by 25 November",
-      "asOf": "2026-11-18",
+      "label": "Live privacy exposures",
+      "baseline": "3 on 18 November",
+      "current": "1 (waiting on the hosting provider)",
+      "target": "0",
+      "asOf": "2026-12-05",
       "source": {
-        "label": "Runner job logs"
+        "label": "Privacy triage and its issues"
       }
     },
     {
-      "label": "Claims reviewed",
-      "baseline": "43 reviewed of 2,508 candidates",
-      "current": "43",
-      "target": "Policy decided 21 November, applied by 11 December",
-      "asOf": "2026-11-18",
+      "label": "Scheduled jobs on the always-on runner",
+      "baseline": "0 on 18 November: the runner was logged out",
+      "current": "7 loaded, last runs exited cleanly",
+      "target": "Hold, with a weekly health read",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Runner job list and logs"
+      }
+    },
+    {
+      "label": "Claims by review status",
+      "baseline": "43 reviewed of 2,508 candidates on 18 November",
+      "current": "8,570 approved, 73 rejected, 2,370 candidates",
+      "target": "Doubtful approvals filtered out of briefs",
+      "asOf": "2026-12-05",
       "source": {
         "label": "Claims store, status counts"
-      }
+      },
+      "note": "Of the approved, 670 were approved when the reviewer abstained and 183 unsupported claims were used in briefs: 853 to filter."
+    },
+    {
+      "label": "Quote precision on a blind 20-row check",
+      "baseline": "13 of 20 before code-fetched quotes",
+      "current": "18 of 20 on one event",
+      "target": "Hold at 16 or more on the next live run",
+      "asOf": "2026-11-22",
+      "source": {
+        "label": "Blind precision check"
+      },
+      "note": "The ranges overlap; one event is not enough to call it."
     },
     {
       "label": "Open pull requests across the two repos",
-      "baseline": "18, and growing with every parallel session",
-      "current": "18",
-      "target": "5 or fewer by 21 November",
-      "asOf": "2026-11-18",
+      "baseline": "18 on 18 November",
+      "current": "6",
+      "target": "Under 8",
+      "asOf": "2026-12-05",
       "source": {
         "label": "GitHub, open PRs"
       }
     },
     {
       "label": "Tracked items past their due date",
-      "baseline": "More than 40, and growing",
-      "current": "More than 40",
-      "target": "5 or fewer by 21 November",
-      "asOf": "2026-11-18",
+      "baseline": "More than 40 on 18 November",
+      "current": "39 among the 250 most recently updated",
+      "target": "Under 10",
+      "asOf": "2026-12-05",
       "source": {
         "label": "Issue tracker"
-      }
-    },
-    {
-      "label": "Live privacy exposures",
-      "baseline": "Unknown before the 18 November triage",
-      "current": "3 (1 waiting on the hosting provider)",
-      "target": "0 by 25 November",
-      "asOf": "2026-11-18",
-      "source": {
-        "label": "Privacy triage, 18 November"
       }
     }
   ],
@@ -132,27 +148,32 @@
       "date": "2026-11-18",
       "decision": "Exposures are fixed in this order: the provider request first, then one guard change covering both disguised-contact gaps.",
       "why": "Only one exposure is live in practice, and the other two share a single fix, so one review covers both."
+    },
+    {
+      "date": "2026-11-27",
+      "decision": "No build freezes, budgets or caps: the January freeze and the two-session limit are lifted; invariants stay hard.",
+      "why": "Alex's ruling: reins go on after a real failure, not before."
+    },
+    {
+      "date": "2026-11-22",
+      "decision": "The insight layer is parked.",
+      "why": "Its premises were grounded 36% of the time against a 50% go line set in advance."
     }
   ],
   "open": [
     {
-      "question": "Claim review policy: 2,508 candidates, 43 reviewed.",
+      "question": "Filter the 853 doubtful claims out of briefs, reversibly, with an 'unverified' label?",
       "owner": "Alex",
-      "needBy": "2026-11-21",
-      "unblocks": "The 11 December graph milestone",
-      "recommendation": "Model review on traceability, with Alex sampling 50. Fact-checking stays at the point of use."
+      "needBy": "2026-12-09",
+      "unblocks": "Briefs built only on traceable claims",
+      "recommendation": "Yes: the filter is reversible and the claims stay stored."
     },
     {
-      "question": "Should research inferences enter the graph as low-confidence leads?",
+      "question": "Build the empty-reference guard and the data repair as one pull request for review?",
       "owner": "Alex",
-      "needBy": "2026-11-20",
-      "recommendation": "Admit them flagged as inference, kept out of anything published until checked."
-    },
-    {
-      "question": "Does sequencing the rest of the graph to January sit right?",
-      "owner": "Alex",
-      "needBy": "2026-11-20",
-      "recommendation": "Yes: review attention is the constraint. If not, the graph takes the second session and the eval study slips."
+      "needBy": "2026-12-06",
+      "unblocks": "Correct brief linkage for two events",
+      "recommendation": "Yes: small and contained, and the bug has now hit twice."
     }
   ],
   "risks": [
@@ -177,32 +198,40 @@
   ],
   "nextSteps": [
     {
-      "action": "Review and merge the sweep fix before the next scheduled run",
+      "action": "Decide the doubtful-claims filter and the empty-reference fix",
       "owner": "Alex",
-      "due": "2026-11-19"
+      "due": "2026-12-09"
     },
     {
-      "action": "Log the always-on runner back in for scheduled jobs",
-      "owner": "Alex",
-      "due": "2026-11-19"
-    },
-    {
-      "action": "Draft one guard change for the two disguised-contact gaps, for human review",
+      "action": "Build the guard and repair the two brief records",
       "owner": "Claude Code",
-      "due": "2026-11-21"
+      "due": "2026-12-12"
     },
     {
-      "action": "Rescope the two health checks that can never pass; restore the failing scheduled job's secret",
-      "owner": "Alex",
-      "due": "2026-11-21"
+      "action": "Re-measure quote precision on the next live research run",
+      "owner": "Claude Code",
+      "due": "2026-12-12"
     },
     {
-      "action": "Confirm the hosting provider's removal and re-check",
+      "action": "Review the event-day inbox refresh pull request",
       "owner": "Alex",
-      "due": "2026-11-25"
+      "due": "2026-12-09"
+    },
+    {
+      "action": "Confirm the hosting provider's removal",
+      "owner": "Alex",
+      "due": "2026-12-12"
     }
   ],
   "log": [
+    {
+      "date": "2026-12-05",
+      "text": "Runner on 7 jobs; claims policy applied (8,570 approved). Doubtful-claims filter and an empty-reference bug sent to Alex. CRM cleanup became a sub-project; the capability audit closed."
+    },
+    {
+      "date": "2026-11-22",
+      "text": "Quote pipeline landed; blind precision 18/20 vs 13/20 on one event. Insight layer parked at 36% grounding. Disguised-contact guard merged."
+    },
     {
       "date": "2026-11-18",
       "text": "Privacy triage done (3 exposures, 11 hardening); sweep crash fixed in review; health check traced to two checks that could never pass plus one failing job."
@@ -231,12 +260,19 @@
     "YED-355",
     "YED-353",
     "YED-426",
-    "YED-204"
+    "YED-204",
+    "YED-512",
+    "YED-520",
+    "YED-551",
+    "YED-500",
+    "YED-530",
+    "YED-392"
   ],
   "stack": [
     "Supabase",
     "Python",
     "GitHub Actions",
     "Claude Code"
-  ]
+  ],
+  "expectedImpact": "Briefs and posts built on claims that can be traced to a source, with privacy exposures at zero. Measured by live exposures (baseline 3 on 18 November, now 1), doubtful claims reachable by briefs (853 now, target 0), and quote precision on a blind check (baseline 13 of 20, last A/B 18 of 20)."
 }

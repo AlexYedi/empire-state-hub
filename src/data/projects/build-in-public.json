@@ -1,0 +1,163 @@
+{
+  "slug": "build-in-public",
+  "title": "Build in public: posts and the build journal",
+  "kind": "project",
+  "status": "active",
+  "health": "at-risk",
+  "tagline": "Share what is being built, the decisions and trade-offs behind it and what failed, and ask builders for their view, between event posts.",
+  "phase": "Pilot post in the three-model edit; journal rewrite piloting on three days",
+  "owner": "Alex Yedibalian + Claude Code",
+  "started": "2026-12-04",
+  "target": "2027-01-15",
+  "updated": "2026-12-05",
+  "bottomLine": "Until now every post came from an event, and the build itself showed up only in the repos and a journal that read as a list of what happened. The first build-in-public post is drafted and in the seats' edit. The journal is being rewritten so each entry shows what triggered the decision, where it came from, what it was grounded in, and the result against a do-nothing baseline.",
+  "healthReason": "At risk: the stream started late, and nothing has been published yet. Green once the pilot posts and Alex sets the cadence.",
+  "pathToGreen": "Pilot posted by 9 December; the three-day journal pilot approved and the rest rewritten by 15 December.",
+  "why": "The work is the portfolio. A hiring manager or a fellow builder learns more from one honest trade-off than from a feature list, and asking real questions brings in feedback the system can't generate alone.",
+  "mission": "A build-in-public post between event posts, on one real decision, trade-off, failure or open question, ending with a question builders can answer. It uses the same machinery as event posts: three reader variants, seats edit, all three rank. Alongside it, every build-journal entry is rewritten to carry its reasoning and evidence, and only items with a record dated before the decision count as having informed it.",
+  "destination": "A steady build-in-public post between event posts, at a cadence Alex sets after the pilot, and a journal a stranger can read cold: why each decision was made, what grounded it, and whether it worked.",
+  "expectedImpact": "More conversations with people who build and hire for agentic systems, started by the work rather than by outreach. Measured per post by impressions against the event-post median (318 at last count) and by replies from outside the event circuit. For the journal: the share of entries carrying sourced reasoning (baseline 0 of 67).",
+  "showcase": [
+    "Share-and-ask posts about real trade-offs, including mechanisms built and then removed",
+    "A provenance rule for the journal: 'informed the decision' only with a dated record from before it",
+    "The same three-model edit and ranking that event posts get"
+  ],
+  "milestones": [
+    {
+      "title": "Stream defined; pilot topic chosen (the three-model loop)",
+      "status": "done",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Journal: one sample entry rewritten with reasoning and evidence",
+      "status": "done",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Pilot post drafted, variants picked, in the seats' edit",
+      "status": "active",
+      "date": "2026-12-09",
+      "hill": "downhill"
+    },
+    {
+      "title": "Journal: three-day pilot with sourced 'informed it' labels, for Alex to judge",
+      "status": "active",
+      "date": "2026-12-09",
+      "hill": "uphill"
+    },
+    {
+      "title": "Every journal entry rewritten in the new format",
+      "status": "next",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Cadence held for four weeks; format reviewed",
+      "status": "later",
+      "date": "2027-01-15"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Build-in-public posts published",
+      "baseline": "0: every post so far came from an event",
+      "current": "0",
+      "target": "Pilot, then the cadence Alex sets (proposed one a week)",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Content Drafts database, published rows"
+      }
+    },
+    {
+      "label": "Journal entries with sourced reasoning",
+      "baseline": "0 of 67 (entries were capped at three lines)",
+      "current": "1 sample",
+      "target": "67 of 67",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Hub build journal"
+      }
+    },
+    {
+      "label": "Impressions per build-in-public post",
+      "baseline": "Event-post median, 318",
+      "current": "No posts yet",
+      "target": "At or above the event-post median, plus one reply from outside the event circuit",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "LinkedIn post analytics"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-04",
+      "decision": "Add a build-in-public stream between event posts, pilot first.",
+      "why": "The build was invisible outside the repos; it is the strongest proof available."
+    },
+    {
+      "date": "2026-12-05",
+      "decision": "Journal entries carry reasoning, not a record of events: trigger data, decision source, grounding, result against baseline, what is open.",
+      "why": "The three-line entries were unreadable to anyone outside the work."
+    }
+  ],
+  "open": [
+    {
+      "question": "Approve the edited pilot and its closing line.",
+      "owner": "Alex",
+      "needBy": "2026-12-08",
+      "unblocks": "The carousel render and post #2",
+      "recommendation": "Approve after the seats' edit; keep the closing question."
+    }
+  ],
+  "risks": [
+    {
+      "risk": "A journal entry claims a source informed a decision when it came later.",
+      "mitigation": "'Informed it' only with a dated record from before the decision; later finds are labelled as related work."
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption": "Builders answer a real question more than they react to an announcement.",
+      "test": "Replies per post on the first four posts, against the event-post baseline."
+    }
+  ],
+  "nextSteps": [
+    {
+      "action": "Approve the pilot and its closing line",
+      "owner": "Alex",
+      "due": "2026-12-08"
+    },
+    {
+      "action": "Render the pilot carousel and draft post #2",
+      "owner": "Claude Code",
+      "due": "2026-12-09"
+    },
+    {
+      "action": "Finish the three-day journal pilot",
+      "owner": "Claude Code",
+      "due": "2026-12-09"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-05",
+      "text": "Pilot variants picked and sent to the seats. Journal sample rewritten; three days traced to dated sources; council round one in."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Stream opened after Alex flagged that the build had gone unshared for too long."
+    }
+  ],
+  "links": [],
+  "tracking": [
+    "YED-557",
+    "YED-548"
+  ],
+  "stack": [
+    "Claude Code",
+    "Gemini CLI",
+    "Codex CLI",
+    "Notion",
+    "Headless Chrome"
+  ]
+}

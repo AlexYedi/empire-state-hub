@@ -135,6 +135,12 @@ export function ProjectView({
         <Block title={ed ? "Where it's going" : "definition of done"} body={p.destination} />
       </section>
 
+      {p.expectedImpact && (
+        <section className="mt-8 border-l-2 border-accent pl-5">
+          <Block title={ed ? "Expected impact, and how we'll know" : "impact + measure"} body={p.expectedImpact} />
+        </section>
+      )}
+
       <section className="mt-12 rounded-lg border border-border bg-surface p-6">
         <h2 className={h2}>{ed ? "What this shows" : "Capabilities exercised"}</h2>
         <ul className="mt-4 space-y-2 text-sm leading-relaxed">
