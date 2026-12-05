@@ -107,6 +107,8 @@ export const ProjectSchema = z
     why: Text,
     mission: Text,
     destination: Text,
+    // What the work changes for its readers and how we will know: the outcome, the measure that shows it, and its do-nothing baseline.
+    expectedImpact: Text.max(600).optional(),
     showcase: z.array(Text).min(1).max(5),
     milestones: z.array(Milestone).min(1),
     metrics: z.array(Metric).default([]),

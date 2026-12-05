@@ -1,0 +1,123 @@
+{
+  "slug": "crm-after-cap",
+  "title": "CRM after the free-tier cap",
+  "kind": "sub-project",
+  "parent": "graph-and-guardrails",
+  "status": "active",
+  "health": "on-track",
+  "tagline": "The CRM hit its 1,000-contact free cap. The cause is fixed and the records are cleaned up. Next: where relationship records should live.",
+  "phase": "Cleanup done; system-of-record decision open",
+  "owner": "Alex Yedibalian + Claude Code",
+  "started": "2026-11-30",
+  "target": "2026-12-12",
+  "updated": "2026-12-05",
+  "bottomLine": "In late October the CRM's email integration began logging every incoming email and creating a contact for each new sender, mostly newsletters and vendors. That filled the 1,000-contact free cap and blocked the pipeline's own writes. Logging is off, and the cleanup is done: 449 contacts and 342 companies remain. What's left is deciding where relationship records live.",
+  "healthReason": "On track: writes are unblocked with about half the cap free, and nothing new is being auto-created.",
+  "why": "The CRM should hold only people Alex has met or will meet at events. Auto-captured senders filled the cap, blocked real records, and put mail into a tier the data rules never meant to hold it.",
+  "mission": "Stop the auto-capture, remove what it created after review, then decide the system of record: the CRM narrowed to event principals and people met, or relationship fields in Notion. Clay stays the enrichment layer, not the record.",
+  "destination": "One decided system of record, written up as a new architecture decision, with room under the cap through the season and no auto-created contacts.",
+  "expectedImpact": "Pipeline writes stay unblocked, and every record is someone real. Measured by contacts against the cap (baseline 1,002 of 1,000, blocked, on 30 November) and auto-created contacts per week (baseline about 140 a week from late October).",
+  "showcase": [
+    "Root-causing a data problem live before touching it: the integration change, dated to the week",
+    "Deleting only from a reviewed candidate list, with a 90-day undo",
+    "Keeping the enrichment tool out of the system-of-record role, on the vendor's own documentation"
+  ],
+  "milestones": [
+    {
+      "title": "Root cause found: email logging creating a contact per sender",
+      "status": "done",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Auto-capture off; reviewed cleanup of contacts and companies",
+      "status": "done",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "System of record decided and written up",
+      "status": "next",
+      "date": "2026-12-12"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Contacts against the 1,000 free cap",
+      "baseline": "1,002 on 30 November: writes blocked",
+      "current": "449",
+      "target": "Under 800 through January",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "CRM record counts"
+      }
+    },
+    {
+      "label": "Companies",
+      "baseline": "564",
+      "current": "342",
+      "target": "Only companies tied to a real contact or event",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "CRM record counts"
+      }
+    },
+    {
+      "label": "Contacts auto-created per week",
+      "baseline": "About 140 a week from late October",
+      "current": "0 since logging was turned off",
+      "target": "0",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "CRM contact create dates"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-05",
+      "decision": "Clay is not the system of record.",
+      "why": "Clay's own documentation positions it as an enrichment layer that syncs into a CRM, and its deal records are read-only."
+    }
+  ],
+  "open": [
+    {
+      "question": "Where should relationship records live: the CRM narrowed to people met, or relationship fields in Notion?",
+      "owner": "Alex",
+      "needBy": "2026-12-12",
+      "unblocks": "The architecture decision and any pipeline changes",
+      "recommendation": "Keep the free CRM, narrowed to event principals and people met; revisit if the cap binds again."
+    }
+  ],
+  "risks": [
+    {
+      "risk": "A future integration setting re-enables capture.",
+      "mitigation": "A weekly count of new contacts in the runner's health check."
+    }
+  ],
+  "assumptions": [],
+  "nextSteps": [
+    {
+      "action": "Decide the system of record",
+      "owner": "Alex",
+      "due": "2026-12-12"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-05",
+      "text": "Cleanup done: contacts 449, companies 342. Clay ruled out as the record."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Cap hit; root cause traced to email logging that started the week of 26 October."
+    }
+  ],
+  "links": [],
+  "tracking": [
+    "YED-527"
+  ],
+  "stack": [
+    "HubSpot",
+    "Clay",
+    "Notion"
+  ]
+}

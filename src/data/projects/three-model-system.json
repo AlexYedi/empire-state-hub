@@ -1,0 +1,175 @@
+{
+  "slug": "three-model-system",
+  "title": "Three-model system: Claude, Gemini and Codex",
+  "kind": "project",
+  "status": "active",
+  "health": "on-track",
+  "tagline": "Claude drafts; Gemini and Codex edit and judge. Every plan, review and post gets three independent reads, with the transcript kept verbatim.",
+  "phase": "Live; close-out list of 8 open items",
+  "owner": "Alex Yedibalian + Claude Code",
+  "started": "2026-11-26",
+  "target": "2026-12-09",
+  "updated": "2026-12-05",
+  "bottomLine": "Gemini and Codex are permanent co-authors and judges next to Claude. Councils run blind, then each model answers the others, and the transcript is hash-verified. The content loop is live: Claude writes, the other two edit, all three rank. The core closed on 4 December; 8 of the 21 close-out items remain, mostly waiting on the first post to go through the whole loop.",
+  "healthReason": "On track: the core is merged and the seat canary passed 3 of 3 runs. What's left is evidence from the first full live run.",
+  "why": "One model grading its own work has blind spots that look like confidence. Three model families disagree in useful places, and the disagreements are where the review value is.",
+  "mission": "Wire Gemini and Codex into planning, review and content as permanent seats, behind a gate that refuses only email addresses and phone numbers. Never filter or demote a seat's output: merge it into a joint synthesis and show disagreements side by side. Then close every open decision and follow-up the setup raised.",
+  "destination": "Every plan, review, brief and post can call all three models from one command, the close-out list is empty, and one post has gone through the full loop to a review-ready draft with three ranked variants.",
+  "expectedImpact": "Fewer errors reach Alex's review, and each review starts from the disagreements rather than a blank page. Measured by seeded errors caught (baseline: Claude alone; both seats caught 3 of 3 on 2 December), findings per review that change the outcome, and Alex's edits per post after the loop compared with the event posts before it.",
+  "showcase": [
+    "Blind-then-cross councils with hash-verified verbatim transcripts",
+    "A strict rule against filtering another model's output: disagreements are shown, not resolved away",
+    "One property test (a spawned agent cannot act) replacing six flaky per-tool probes",
+    "Removal as a first-class outcome: a privacy checkbox built and then removed end to end"
+  ],
+  "milestones": [
+    {
+      "title": "Gemini and Codex wired in as seats; council and second-opinion scripts on main",
+      "status": "done",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Context broker picked; gate narrowed to email and phone only",
+      "status": "done",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Content loop live: Claude writes, seats edit, all three rank",
+      "status": "done",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Seat tool surfaces locked down; canary green 3 of 3",
+      "status": "done",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "First post through the full loop to a review-ready draft",
+      "status": "active",
+      "date": "2026-12-08",
+      "hill": "downhill",
+      "note": "The build-in-public pilot is in the seats' edit now."
+    },
+    {
+      "title": "Close-out list empty; removal pass on rules nobody cites",
+      "status": "next",
+      "date": "2026-12-09"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Close-out items still open",
+      "baseline": "21 when the list opened on 2 December",
+      "current": "8",
+      "target": "0",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Close-out issue checklist"
+      }
+    },
+    {
+      "label": "Seeded errors caught by the seats",
+      "baseline": "No second reader before 26 November",
+      "current": "3 of 3 for both Gemini and Codex",
+      "target": "Hold on every canary run",
+      "asOf": "2026-12-02",
+      "source": {
+        "label": "Live canary on main"
+      }
+    },
+    {
+      "label": "Posts that went through the full loop to a review-ready draft",
+      "baseline": "0",
+      "current": "0 (the 2 December test stopped before Notion on open flags)",
+      "target": "1, then every post",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Content Drafts database"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-11-26",
+      "decision": "Claude, Gemini and Codex are permanent co-authors and judges.",
+      "why": "Three model families find different faults; the disagreements are the value."
+    },
+    {
+      "date": "2026-12-02",
+      "decision": "The gate refuses only email addresses and phone numbers; nothing else is filtered on the seat path.",
+      "why": "Filtering the seats' inputs hid exactly the context they needed to judge."
+    },
+    {
+      "date": "2026-12-02",
+      "decision": "Posts ship three variants, one per reader; Claude drafts, the seats edit, all three rank blind.",
+      "why": "Seats are stronger as editors and judges than as parallel drafters."
+    }
+  ],
+  "open": [
+    {
+      "question": "Pick 3 to 5 published posts as voice exemplars for the editors.",
+      "owner": "Alex",
+      "needBy": "2026-12-09",
+      "unblocks": "Exemplars replacing voice rules in the removal pass",
+      "recommendation": "Four posts are already in review in the pipeline repo; confirm them."
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Rules keep accumulating until agents stumble over them.",
+      "mitigation": "The removal pass cuts rules no editor cites and moves anything a script can check out of the prompt."
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption": "The seats' edits make posts better, not just different.",
+      "test": "Alex's ranking and edit count on the first ten posts through the loop."
+    }
+  ],
+  "nextSteps": [
+    {
+      "action": "Finish the first post through the full loop",
+      "owner": "Claude Code",
+      "due": "2026-12-08"
+    },
+    {
+      "action": "Confirm the voice exemplars",
+      "owner": "Alex",
+      "due": "2026-12-09"
+    },
+    {
+      "action": "Work the close-out list to empty",
+      "owner": "Claude Code",
+      "due": "2026-12-09"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-05",
+      "text": "Perplexity declined; subscription decisions being sorted by architecture, implementation and execution."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Core closed. Canary replaced by one property probe, 3 of 3 green; seat prompts fit under each CLI's limit."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Broker, narrow gate and content loop merged; close-out list opened with 21 items."
+    }
+  ],
+  "links": [],
+  "tracking": [
+    "YED-517",
+    "YED-547",
+    "YED-548",
+    "YED-549",
+    "YED-545",
+    "YED-558"
+  ],
+  "stack": [
+    "Claude Code",
+    "Gemini CLI",
+    "Codex CLI",
+    "Python"
+  ]
+}

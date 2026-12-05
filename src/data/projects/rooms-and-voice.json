@@ -5,13 +5,13 @@
   "status": "active",
   "health": "at-risk",
   "tagline": "Every room attended becomes checked posts and dated follow-ups, at about two posts a week, with the event pipeline in maintenance.",
-  "phase": "Close-out: two supervised router runs, holiday-week cadence",
+  "phase": "Week of 7 December researched; content in one session next",
   "owner": "Alex Yedibalian + Claude Code",
   "started": "2026-11-18",
   "target": "2027-01-15",
-  "updated": "2026-11-24",
-  "bottomLine": "The event pipeline already produces about two posts a week. This track keeps it there, closes the post-event routing work by 3 December, and clears the stale content queue. Growth in volume is not the goal; finishing what each room starts is.",
-  "healthReason": "The first supervised router run was due 25 November and has no qualifying room: nothing has been uploaded from a room since the 18 November run. If that run counts as the first, the track is back on track.",
+  "updated": "2026-12-05",
+  "bottomLine": "All five events attended in the week of 7 December are researched, including the full run on Deepline's lightning talks: 20 entities, a brief with a five-section deep read, and graph staging. Build Without Breaking went from room to posted post-event post in one day. Next, the week's pre-event content runs in one session, through the three-model edit.",
+  "healthReason": "On track for research and posting. Still at risk on the backlog: four published posts are waiting on their outcome numbers, and the second-post angles from two rooms are undecided.",
   "why": "Rooms are where the writing, the community standing and the conversations come from. The pipeline produces well; the gap is finishing: drafts and follow-ups that never close.",
   "mission": "Keep research and drafting running for attended events, merge and prove the post-event router, hold the publishing cadence, and clear any content item older than ten days.",
   "destination": "On 3 December the router is merged and proven on two supervised runs and the post-event project closes. Through 15 January the cadence holds at about two posts a week, with no content item older than ten days.",
@@ -30,19 +30,20 @@
     },
     {
       "title": "Post-event router merged; first supervised run",
-      "status": "active",
-      "date": "2026-11-25",
-      "note": "The router merged on 11 November. The first run is waiting for a room with an uploaded recording, transcript or notes."
+      "status": "done",
+      "date": "2026-12-02",
+      "note": "Live runs on 19 November and 2 December (unattended, close-check PASS). Supervised runs continue under the post-event sub-project."
     },
     {
       "title": "Second supervised run; post-event project closed",
       "status": "next",
-      "date": "2026-12-03"
+      "date": "2026-12-19"
     },
     {
       "title": "Eval write-up post goes out through the normal content flow",
       "status": "later",
-      "date": "2026-12-15"
+      "date": "2026-12-15",
+      "note": "The study is sealed; the write-up post follows the 15 December publish."
     },
     {
       "title": "Cadence held for eight weeks; decide on Long Reads and X on the hub",
@@ -106,20 +107,7 @@
       "why": "It saves prep hours in the holiday weeks."
     }
   ],
-  "open": [
-    {
-      "question": "Which of the ten open content items still ship?",
-      "owner": "Alex",
-      "needBy": "2026-11-26",
-      "recommendation": "Keep the second Postgres post and the check of the speaker's slide numbers it depends on. Close the rest."
-    },
-    {
-      "question": "Which room is the first supervised router run?",
-      "owner": "Alex",
-      "needBy": "2026-11-25",
-      "recommendation": "Count the 19 November run if its routing plan was approved before it wrote; otherwise run the next room with an upload."
-    }
-  ],
+  "open": [],
   "risks": [
     {
       "risk": "A busy event week takes a whole session for content.",
@@ -138,22 +126,35 @@
   ],
   "nextSteps": [
     {
-      "action": "Answer the content triage and first-run questions",
+      "action": "Steer the Deepline brief",
       "owner": "Alex",
-      "due": "2026-11-26"
+      "due": "2026-12-06"
     },
     {
-      "action": "Research the 2 December summit and the week's other events; post the Upcoming Week roundup on 29 November",
+      "action": "Week-of-7-December pre-event content in one session (posts, connection notes, questions)",
       "owner": "Claude Code",
-      "due": "2026-11-29"
+      "due": "2026-12-06"
     },
     {
-      "action": "Draft the eval write-up, then the post and long read",
+      "action": "Paste the LinkedIn numbers for the four posts awaiting outcomes",
+      "owner": "Alex",
+      "due": "2026-12-09"
+    },
+    {
+      "action": "Supervised post-event run on the next attended room with an upload",
       "owner": "Claude Code",
-      "due": "2026-12-03"
+      "due": "2026-12-10"
     }
   ],
   "log": [
+    {
+      "date": "2026-12-02",
+      "text": "Build Without Breaking: room to posted post-event post in a day, with the carousel and first comment."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Deepline lightning talks researched end to end; all five events attended in the week of 7 December have briefs."
+    },
     {
       "date": "2026-11-24",
       "text": "Thanksgiving week has no events on the calendar, so its one post is the next week's roundup. Ten content items sent for a keep-or-cancel call. The first supervised router run is waiting for an uploaded room."
@@ -177,11 +178,15 @@
     "YED-360",
     "YED-270",
     "YED-274",
-    "YED-369"
+    "YED-369",
+    "YED-552",
+    "YED-553",
+    "YED-537"
   ],
   "stack": [
     "Claude Code",
     "Notion",
     "Headless Chrome"
-  ]
+  ],
+  "expectedImpact": "Rooms turn into named relationships at target companies and posts people read. Measured by posts per week against a held target of about 2, content items past due (target 0), and outcomes tagged per post against the do-nothing baseline (the pre-event median)."
 }

@@ -3,15 +3,15 @@
   "title": "Claude capability audit",
   "tagline": "Six months of Anthropic releases checked against every active repo: what we already use, what we're missing, and what's worth adopting first.",
   "kind": "sub-project",
-  "status": "active",
+  "status": "archived",
   "health": "on-track",
-  "phase": "Fixes and checks done; first scheduled model job next",
+  "phase": "Closed: all three conditions hold",
   "owner": "Alex Yedibalian + Claude Code",
   "started": "2026-11-10",
   "target": "2026-11-30",
-  "updated": "2026-11-18",
-  "bottomLine": "All three deadline fixes shipped on 11 November, and both follow-up checks passed. Agent definitions that name a model by alias follow the current model, and delegated agents can now write to Notion. The eval runner now uses its own verified copy of the CLI, so routine updates can't stop it. The scheduled job runs on the Mac mini, decided 10 November. What's left is putting a model-driven sweep on that schedule.",
-  "healthReason": "Every deadline item is done and no risk is above low. The remaining work runs on a runner that's already decided and installed.",
+  "updated": "2026-12-05",
+  "bottomLine": "Closed. No retired model is hard-coded, the eval study ran on a pinned model and CLI, and a model-driven market sweep now runs on the always-on runner without anyone starting a session (on 4 December it covered 3 themes and logged 21 items). Ongoing watching for model and tool changes moves to the software factory's stack radar.",
+  "healthReason": "All three conditions held as of 4 December.",
   "why": "Diagnosis: Anthropic shipped new models, Claude Code features and API tools almost every week from May to November 2026, and nobody had checked them against the work in flight. The audit found that the system runs almost entirely inside Claude Code sessions, not through direct API calls. So the leverage is in agent tooling, and the exposure is in hard-coded model IDs.",
   "mission": "Inventory how each active repo uses Claude (models, Claude Code agents, skills and hooks, CI, direct API calls). Map the May–November 2026 release notes onto that inventory. Then rank what to change, by deadline first and by fit with current priorities second. Adopt a feature only when a named roadmap item needs it.",
   "destination": "Three conditions. No retired or retiring model is hard-coded anywhere. The eval study runs on a pinned model and CLI version. And one recurring job that runs a model runs on a schedule, without anyone starting a session. Done when all three hold and every remaining idea is either adopted or explicitly dropped.",
@@ -27,18 +27,7 @@
       "owner": "Alex Yedibalian"
     }
   ],
-  "nextSteps": [
-    {
-      "action": "Test the pipeline's Notion writer agent end to end with a real, validated payload",
-      "owner": "Claude Code",
-      "due": "2026-11-21"
-    },
-    {
-      "action": "Put the first model-driven theme sweep on the Mac mini schedule",
-      "owner": "Alex Yedibalian",
-      "due": "2026-11-25"
-    }
-  ],
+  "nextSteps": [],
   "milestones": [
     {
       "title": "Inventory of Claude usage across 12 active repos and the user-level setup",
@@ -88,9 +77,9 @@
     },
     {
       "title": "Run the market-intel discovery loop on a schedule",
-      "status": "active",
-      "hill": "downhill",
-      "note": "Runner decided 10 November: the Mac mini, with plain scheduled scripts as the fallback. The nightly reconciler (no model) runs from 12 November. Model-driven sweeps come next."
+      "status": "done",
+      "note": "The daily sweep runs on the Mac mini: 3 themes, 21 valid items, 0 failed on 4 December.",
+      "date": "2026-12-04"
     }
   ],
   "metrics": [
@@ -167,6 +156,10 @@
   "assumptions": [],
   "log": [
     {
+      "date": "2026-12-05",
+      "text": "Closed: the scheduled model-driven sweep is the third condition. Watching for change continues as the stack radar."
+    },
+    {
       "date": "2026-11-18",
       "text": "Now a sub-project of the graph and guardrails track. Two steps left; marked shipped 30 November."
     },
@@ -221,5 +214,6 @@
     "Managed Agents",
     "GitHub Actions"
   ],
-  "parent": "graph-and-guardrails"
+  "parent": "graph-and-guardrails",
+  "completed": "2026-12-04"
 }
