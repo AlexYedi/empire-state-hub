@@ -5,11 +5,11 @@
   "kind": "project",
   "status": "active",
   "health": "at-risk",
-  "phase": "Ready to sign: build verified 18 November; signature due 19 November",
+  "phase": "Study run and sealed 22 November; write-up and publish by 15 December",
   "owner": "Alex Yedibalian + Claude Code",
   "started": "2026-11-04",
   "target": "2026-12-15",
-  "updated": "2026-11-18",
+  "updated": "2026-12-05",
   "why": "The pipeline writes every post, note and brief from a style guide of more than 100 guidance lines. As of 8 November 2026, none of them had been run against a no-guidance control (first-party check of the pipeline repo), so nobody can say which lines change the output.",
   "mission": "AO-EVAL-SUITE, a public, re-runnable eval suite for GTM agent writing, aimed at Alex's own rulebook. It screens failure types against a no-guidance control, then tests rule wordings only where the control fails. The types come from his written corrections, or from the rules he wrote down when his corrections are too thin to rank. Alongside it, an audit of every rule and a backfill of debriefs for attended rooms that never got one.",
   "destination": "A pre-registered study published with its raw samples, grader code and agreement between graders, so a stranger can re-run it. The rulebook keeps only the rules that beat saying nothing, and the count of rules tested appears on this page as a metric. Anyone can check by re-running the suite.",
@@ -53,9 +53,9 @@
     },
     {
       "title": "Pre-registration signed and frozen by hash",
-      "status": "active",
-      "date": "2026-11-19",
-      "note": "Build verified 18 November. Waiting only on the stated prior and the signature."
+      "status": "done",
+      "date": "2026-11-22",
+      "note": "Signed after the stated prior and three pre-sign text decisions. A realism gate passed all 8 types before any sample."
     },
     {
       "title": "Debrief backfill, first wave of three rooms",
@@ -65,32 +65,35 @@
     },
     {
       "title": "Eval runner public",
-      "status": "next",
-      "date": "2026-11-23",
-      "note": "Waits on the repo-home and licence decision."
+      "status": "done",
+      "date": "2026-11-18",
+      "note": "Its own public repo, MIT for code and CC BY 4.0 for data and write-up."
     },
     {
       "title": "Screen up to 8 failure types against the no-guidance control",
-      "status": "next",
-      "date": "2026-11-24",
-      "note": "Decision point written in advance: at least one type fails the control 5 of 16 times, or the null note publishes instead of a full run."
+      "status": "done",
+      "date": "2026-11-22",
+      "note": "Two types failed the control 16 of 16: T5 (empty compliment in a DM) and T8 (citing studies in a DM). The other six failed 0 or 1 of 16."
     },
     {
       "title": "Full run on the failure types the control fails",
-      "status": "later",
-      "date": "2026-12-01"
+      "status": "done",
+      "date": "2026-11-22",
+      "note": "128 samples. Rule wording B and C: 0 of 16 on both types against 16 of 16 for no rule (Holm p below 0.001). Long context D: 9 of 16 on T5, 15 of 16 on T8. Analysis written before any grade was seen."
     },
     {
       "title": "Outside graders re-grade blind, with agreement published",
-      "status": "later",
+      "status": "next",
       "date": "2026-12-11",
-      "note": "Proposed for the pre-registration: two graders by 11 December and a third as an addendum, written in before the hash so it is a design choice, not a deviation."
+      "note": "Proposed for the pre-registration: two graders by 11 December and a third as an addendum, written in before the hash so it is a design choice, not a deviation.",
+      "hill": "uphill"
     },
     {
       "title": "Eval suite and write-up published",
-      "status": "later",
+      "status": "next",
       "date": "2026-12-15",
-      "note": "The write-up doubles as the pilot hub long read."
+      "note": "The write-up doubles as the pilot hub long read.",
+      "hill": "uphill"
     },
     {
       "title": "Evidence page and an 8-minute walkthrough",
@@ -133,15 +136,16 @@
       "note": "Input metric. Below the floor, so the written fallback applies. Whether to keep it or change the source (branch 1 or 2) is the open decision. Only these counts leave the private export."
     },
     {
-      "label": "Style-guide lines tested against a no-guidance control",
-      "baseline": "0 (none had ever been tested)",
-      "current": "0",
-      "target": "Every failure type the control fails, tested in up to 5 arms by 29 November",
-      "asOf": "2026-11-11",
+      "label": "Failure types tested against a no-guidance control",
+      "baseline": "0 (no style rule had ever been tested)",
+      "current": "8 screened; 2 failed the control; on both, the tested rule cut failures from 16/16 to 0/16",
+      "target": "Write-up published with raw samples and grader code by 15 December",
+      "asOf": "2026-11-22",
       "source": {
-        "label": "First-party check of the pipeline repo"
+        "label": "Study results file in the public eval repo",
+        "url": "https://github.com/AlexYedi/ao-eval-suite"
       },
-      "note": "Output metric: the number this project exists to move. It cannot move before the pre-registration is signed."
+      "note": "Output metric: the number this project exists to move."
     }
   ],
   "decisions": [
@@ -188,17 +192,6 @@
   ],
   "open": [
     {
-      "question": "Sign the pre-registration: confirm the failure-type list, state a prediction before any sample, and pick the marketplace GTM skill tested as one of the arms.",
-      "owner": "Alex",
-      "needBy": "2026-11-19"
-    },
-    {
-      "question": "Where AO-EVAL-SUITE lives: its own public repo (recommended), or a folder in an existing one. Also its licence.",
-      "owner": "Alex",
-      "needBy": "2026-11-23",
-      "unblocks": "The runner going public"
-    },
-    {
       "question": "Whether the style-guide update loop should also read his working sessions: it reads review comments, but since September his corrections have mostly happened in conversation.",
       "owner": "Alex",
       "needBy": "2026-11-25",
@@ -244,6 +237,14 @@
   ],
   "log": [
     {
+      "date": "2026-12-05",
+      "text": "Page corrected: it still showed the signature as due after the study had run."
+    },
+    {
+      "date": "2026-11-22",
+      "text": "Signed, screened, run and sealed in one day: 2 of 8 failure types failed the control every time, and on both the rule cut failures to zero. Analysis written before any grade."
+    },
+    {
       "date": "2026-11-18",
       "text": "Pre-sign build verified complete (arms, fixtures, graders, manifest dry run); sign sheet written. Signature due 19 November."
     },
@@ -266,14 +267,6 @@
     {
       "date": "2026-11-10",
       "text": "Sampling throughput measured: 100 of 100 samples (4 after one retry) in 150 seconds, about 2,400 an hour against a floor of 60. Suite scaffolded, pre-registration drafted, and the export of review comments started for choosing failure types. Health called at risk: the sign date depends on Alex's labels and sign-off."
-    },
-    {
-      "date": "2026-11-08",
-      "text": "Plan rewritten at full scale, claims checked against prior art and narrowed, and the plan signed off."
-    },
-    {
-      "date": "2026-11-06",
-      "text": "First plan written, red-teamed and shared for review."
     }
   ],
   "links": [
@@ -300,29 +293,30 @@
     "Notion",
     "Supabase Postgres"
   ],
-  "bottomLine": "Everything the pre-registration hash covers is built and verified: arms for all eight failure types, fixtures with a clean leak scan, about 40 seeded grader tests passing, and a manifest dry run over 73 files. A sign sheet sets out the three remaining text decisions and the prior Alex has to state. Signing is due 19 November, which keeps the 24 November screen and the 15 December publish.",
-  "healthReason": "At risk until the signature, which is the only open gate. The build work behind it is complete.",
-  "pathToGreen": "On track the day the pre-registration is signed and frozen by hash, due 19 November.",
+  "bottomLine": "The study ran. The pre-registration was signed on 22 November, then screened 8 failure types against a no-guidance control: 2 failed it every time (an empty compliment in a DM, citing studies in a DM). On both, the tested rule cut failures from 16 of 16 to 0 of 16. A long-context arm helped on one type and not the other. The results are sealed. The write-up remains, plus merging the study into the public repo's main branch.",
+  "healthReason": "At risk on dates, not results: the write-up isn't drafted, outside graders haven't re-graded yet, and the study sits on a branch, not main.",
+  "pathToGreen": "Write-up drafted by 10 December, the study branch merged, outside graders asked, published 15 December.",
   "nextSteps": [
     {
-      "action": "State the prior, settle the three pre-sign edits and sign",
-      "owner": "Alex",
-      "due": "2026-11-19"
-    },
-    {
-      "action": "Choose the repo home and licence",
-      "owner": "Alex",
-      "due": "2026-11-23"
-    },
-    {
-      "action": "Run the screen and report against the 5-of-16 rule",
+      "action": "Draft the public write-up from the sealed results",
       "owner": "Claude Code",
-      "due": "2026-11-24"
+      "due": "2026-12-10"
     },
     {
-      "action": "Ask the outside graders",
+      "action": "Merge the study branch into the eval repo's main",
       "owner": "Alex",
-      "due": "2026-11-24"
+      "due": "2026-12-10"
+    },
+    {
+      "action": "Ask the outside graders for a blind re-grade",
+      "owner": "Alex",
+      "due": "2026-12-11"
+    },
+    {
+      "action": "Publish the suite and write-up",
+      "owner": "Alex",
+      "due": "2026-12-15"
     }
-  ]
+  ],
+  "expectedImpact": "The rulebook keeps only rules that beat saying nothing, and anyone can check by re-running the suite. Measured by rules tested against the control (baseline 0; now 2 failure types, both with a rule that works) and by whether outside graders agree with the published grades."
 }

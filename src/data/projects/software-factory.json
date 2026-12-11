@@ -1,0 +1,185 @@
+{
+  "slug": "software-factory",
+  "title": "Software factory: the road to main",
+  "kind": "project",
+  "status": "active",
+  "health": "at-risk",
+  "tagline": "Make the review gate the only road to main, prove one traceable and recoverable delivery, then let agents take work from the tracker unattended.",
+  "phase": "Roadmap v1 written; five gating decisions waiting; Day 0 due 10 December",
+  "owner": "Alex Yedibalian + Claude Code",
+  "started": "2026-12-05",
+  "target": "2026-12-22",
+  "updated": "2026-12-05",
+  "bottomLine": "Five talks on software factories were used as a yardstick, and the system scores Level 2–3 on their 0–6 ladder, with some Level 5 parts. The gate exists but is not the road to main: 86 of 110 merges since 13 November had no approving review. A three-model council agreed on the order: prove one recoverable delivery end to end before building more platform. Five decisions gate the next two weeks.",
+  "healthReason": "At risk until the five roadmap decisions are made. Day 0 has a hard date: the gate's evidence must be archived before 13 December.",
+  "pathToGreen": "Decisions made by 8 December, Day 0 merged by 10 December, and one tracer delivery through the gate by 12 December.",
+  "why": "Agents write most of the code here, and one person reviews it. A factory only earns trust if every change takes the same checked road, leaves a record, and can be undone the same way. Today most changes take a shortcut, so the review layer carries little weight.",
+  "mission": "Agents author as their own identity so the gate becomes the real path to main, with the CI workflows pinned and least-privilege. Then one scoped issue goes all the way through: agent-written PR, verified where no secrets live, summarised, merged by Alex, deploy recorded, and recoverable. Then repeat use, then dispatch from a tracker label on the always-on runner. A stack radar watches the tools and models underneath for changes.",
+  "destination": "The production floor: a scoped issue becomes an agent-authored PR, is verified away from secrets, summarised, merged by Alex, deployed with the commit recorded, and recoverable down the same road. An interrupted run resumes without Alex relaying state.",
+  "expectedImpact": "Review effort goes where risk is, and nothing reaches main without a record. Measured by the share of merges that pass through the gate with an approving review (baseline: 24 of 110 since 13 November, 0 of 17 in the week to 5 December) and the count of deliveries that are traceable end to end (baseline 0). The radar's measure is the share of stack changes found by a scan rather than by accident (baseline: all by accident).",
+  "showcase": [
+    "Benchmarking our own system against five practitioner talks and a 0–6 maturity ladder, and reporting the unflattering number",
+    "Choosing a tracer delivery over platform building: prove one real change end to end before adding parts",
+    "Least-privilege CI: pinned actions, named secrets, a separate unprivileged user for the builder",
+    "A sensor for outside change (the stack radar) feeding the same improvement loop as internal traces",
+    "Three models reviewing the roadmap blind, then each other, with the transcript kept verbatim"
+  ],
+  "milestones": [
+    {
+      "title": "Five factory talks mapped onto our system; gaps and maturity scored",
+      "status": "done",
+      "date": "2026-12-05",
+      "note": "Level 2–3 overall on the talks' 0–6 ladder, with Level 5 parts. Tools inventoried, including paid options."
+    },
+    {
+      "title": "Roadmap v1 written and reviewed by a three-model council",
+      "status": "done",
+      "date": "2026-12-05",
+      "note": "All three seats converged on proving one recoverable delivery before building platform pieces."
+    },
+    {
+      "title": "Day 0: gate evidence archived, CI actions pinned, policy documents moved to the strictest review tier",
+      "status": "next",
+      "date": "2026-12-10",
+      "hill": "downhill"
+    },
+    {
+      "title": "Milestone 1: one traceable, recoverable delivery end to end",
+      "status": "next",
+      "date": "2026-12-12",
+      "hill": "uphill",
+      "note": "The tracer is a real graph bug: a research brief stored under an empty reference."
+    },
+    {
+      "title": "Milestone 2: repeated use down the same road; gate read-out",
+      "status": "later",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Milestone 3: dispatch from a tracker label on the runner, under a separate user, with interrupted-run recovery",
+      "status": "later",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Stack radar v0: weekly scan of the tools and models we run on",
+      "status": "later",
+      "date": "2026-12-14"
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Merges to main with an approving review",
+      "baseline": "24 of 110 since 13 November; 0 of 17 in the week to 5 December",
+      "current": "Same: no change yet",
+      "target": "Every merge through the gate after Day 0",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "GitHub merge history, counted 5 December"
+      },
+      "note": "Most merges used an admin bypass because sessions authored as the owner, who cannot approve his own pull requests."
+    },
+    {
+      "label": "Deliveries traceable end to end (issue to recorded deploy, recoverable)",
+      "baseline": "0",
+      "current": "0",
+      "target": "1 by 12 December, then routine",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Factory run records"
+      }
+    },
+    {
+      "label": "Stack changes found by a scheduled scan",
+      "baseline": "0: every change so far was found by accident",
+      "current": "0",
+      "target": "A weekly scan, with at least one adopt or remove shipped from its first cycle",
+      "asOf": "2026-12-05",
+      "source": {
+        "label": "Stack radar digests"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-05",
+      "decision": "Prove one recoverable delivery before building more factory platform.",
+      "why": "All three council seats reached it independently; a platform with no proven road just adds parts."
+    },
+    {
+      "date": "2026-12-05",
+      "decision": "No Perplexity in the research stack.",
+      "why": "Existing search and research agents cover the need; nothing new to pay for or maintain."
+    }
+  ],
+  "open": [
+    {
+      "question": "Five roadmap decisions: agents author as their own identity, CI workflow fixes, merge authority for the lowest-risk tiers, policy documents to the strictest tier, a separate user for the builder.",
+      "owner": "Alex",
+      "needBy": "2026-12-08",
+      "unblocks": "Day 0 and Milestone 1",
+      "recommendation": "Yes to all five; Alex keeps clicking every merge for now, with no auto-merge on any tier."
+    }
+  ],
+  "risks": [
+    {
+      "risk": "The gate's evidence ages out before it is archived.",
+      "mitigation": "Day 0 is dated 10 December, three days ahead of the 13 December cutoff."
+    },
+    {
+      "risk": "An injected instruction reaches a builder that can see the runner's secrets.",
+      "mitigation": "The builder runs as a separate unprivileged user, outside the runner checkout, before any unattended dispatch."
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption": "Merging in the browser after a summary costs Alex seconds, not minutes.",
+      "test": "Time the first ten gated merges in Milestone 2."
+    }
+  ],
+  "nextSteps": [
+    {
+      "action": "Make the five roadmap decisions",
+      "owner": "Alex",
+      "due": "2026-12-08"
+    },
+    {
+      "action": "Day 0: archive the gate evidence, pin actions, move policy documents to the strictest tier",
+      "owner": "Claude Code",
+      "due": "2026-12-10"
+    },
+    {
+      "action": "Run the tracer delivery through the gate",
+      "owner": "Claude Code",
+      "due": "2026-12-12"
+    },
+    {
+      "action": "Stack radar v0 spec and first weekly digest",
+      "owner": "Claude Code",
+      "due": "2026-12-14"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-05",
+      "text": "Track opened. Five factory talks used as a yardstick; roadmap v1 written and reviewed by three models; five gating decisions sent to Alex. Stack radar filed after a tool change was found by accident."
+    }
+  ],
+  "links": [],
+  "tracking": [
+    "YED-559",
+    "YED-560",
+    "YED-561",
+    "YED-562",
+    "YED-563",
+    "YED-564",
+    "YED-565",
+    "YED-566",
+    "YED-516"
+  ],
+  "stack": [
+    "GitHub Actions",
+    "Claude Code",
+    "Linear",
+    "Mac mini runner"
+  ]
+}

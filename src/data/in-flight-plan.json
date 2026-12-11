@@ -1,100 +1,107 @@
 {
-  "charted": "2026-11-18",
-  "horizon": "2027-01-15",
-  "headline": "Too many parallel sessions, one reviewer: re-charted to three public tracks.",
+  "charted": "2026-12-05",
+  "horizon": "2027-01-28",
+  "headline": "Six public tracks, re-charted 5 December: land what's proven, make the factory the road to main, and show the work.",
   "approach": [
-    "By mid-November about a dozen Claude sessions were building at once across five repos. They produced work faster than one person could review it: 18 open pull requests, more than 40 overdue items and a habit of approving without reading. Each session was sensible; together they had lost the plot.",
-    "The re-plan treats review attention as the constraint (Goldratt's Theory of Constraints) and sizes the work to it. At most two Claude sessions run at once, each names its track and milestone before it starts, and anything new gets a date on or after 5 January.",
-    "Three tracks are public below. A fourth runs privately and isn't shown here. Nothing was deleted: work that doesn't fit before January is frozen with an owner and one review date, and privacy items are sequenced first, never dropped."
+    "On 18 November about a dozen parallel sessions had outrun one reviewer, so the work was cut to three public tracks with a two-session limit and a January freeze. That reset worked: open pull requests fell from 18 to 6, the eval study ran and sealed, the runner came back on 7 scheduled jobs, and two of three privacy exposures closed.",
+    "On 27 November the freeze and the session limit were lifted. Limits now go on only after a real failure, and the safety invariants stay hard. New work since then got its own tracks instead of hiding inside old ones: a software factory roadmap, the three-model system, and a build-in-public stream.",
+    "Every track below states why it exists, its expected impact and how that impact is measured. Each metric carries its do-nothing baseline, so a number that hasn't moved reads as no information, not as progress. One job-search track runs privately and isn't shown."
   ],
   "principles": [
     {
-      "title": "Two sessions, maximum",
-      "text": "One track per session; a session that can't name its milestone doesn't start."
+      "title": "Every metric has a baseline",
+      "text": "What the number was, or would be, with no build. A change within noise of it is reported as no information."
     },
     {
-      "title": "Finish before widening",
-      "text": "Land what is in flight, then freeze. New lanes, sources and features queue for 5 January."
+      "title": "Every push updates its track",
+      "text": "A session that moves a track updates its private cold-start page before it stops, and this page whenever a milestone moves."
     },
     {
-      "title": "Privacy first",
-      "text": "Open exposures close before any graph work resumes."
+      "title": "One list for what's open",
+      "text": "Every open item, decision and follow-up lives in the issue tracker with an owner and a date; decisions close on the day they're made."
     },
     {
-      "title": "One weekly review",
-      "text": "Fridays, 30 minutes: numbers against their baselines, health, re-date or cancel anything overdue, one edit per page."
+      "title": "Three reads on what matters",
+      "text": "Plans, reviews and posts go to Claude, Gemini and Codex; disagreements are shown side by side, never filtered."
+    },
+    {
+      "title": "Invariants stay hard",
+      "text": "Privacy guards, one writer per event, and writes kept away from untrusted text are never waived. Everything else can move."
+    },
+    {
+      "title": "Friday review",
+      "text": "Thirty minutes: numbers against baselines, health, re-date or cancel anything overdue, and one edit per page."
     }
   ],
   "tracks": [
     {
-      "slug": "tested-not-vibed",
-      "role": "the build: a public, pre-registered eval suite, published 15 December"
-    },
-    {
       "slug": "rooms-and-voice",
-      "role": "the voice: events into checked posts and follow-ups, about two a week"
+      "role": "the voice: rooms into researched briefs, checked posts and dated follow-ups"
     },
     {
       "slug": "graph-and-guardrails",
-      "role": "the platform: privacy first, land the graph, then hold steady to January"
+      "role": "the platform: privacy first, then a graph of sourced claims that briefs can trust"
+    },
+    {
+      "slug": "tested-not-vibed",
+      "role": "the proof: a pre-registered eval that ran and sealed, published 15 December"
+    },
+    {
+      "slug": "software-factory",
+      "role": "the road to main: every agent change gated, traceable and recoverable"
+    },
+    {
+      "slug": "three-model-system",
+      "role": "the review layer: Claude drafts, Gemini and Codex edit and judge"
+    },
+    {
+      "slug": "build-in-public",
+      "role": "the story: decisions, trade-offs and failures shared, with questions to builders"
     }
   ],
   "calendar": [
     {
-      "week": "Nov 18–21",
-      "focus": "Consolidate: merge or close open PRs, privacy triage, sign the eval pre-registration."
-    },
-    {
-      "week": "Nov 23–27",
-      "focus": "Eval screen 24 November; exposures closed and runner green 25 November; router merged.",
-      "dead": false
-    },
-    {
-      "week": "Nov 30–Dec 4",
-      "focus": "Full eval run; post-event project closes 3 December; capability audit shipped."
-    },
-    {
       "week": "Dec 7–11",
-      "focus": "Outside graders finish; graph v2 lands and the graph track freezes 11 December."
+      "focus": "Factory Day 0 and roadmap decisions; week's event content; eval write-up drafted; doubtful claims kept out of briefs; first build-in-public post."
     },
     {
       "week": "Dec 14–18",
-      "focus": "Eval suite and write-up published 15 December."
+      "focus": "Eval suite and write-up published 15 December; first traceable factory delivery; stack radar's first digest; three-model close-out empty."
     },
     {
       "week": "Dec 21–Jan 1",
-      "focus": "Holiday weeks: one post each, nothing that needs a reply or the runner.",
+      "focus": "Holiday weeks: one post each; factory dispatch from tracker labels on the runner.",
       "dead": true
     },
     {
       "week": "Jan 4–8",
-      "focus": "January queue reviewed 5 January; rulebook cut from the eval results."
+      "focus": "Queue reviewed; rulebook cut to the rules that beat the control."
     },
     {
       "week": "Jan 11–15",
-      "focus": "Eval posts 2 to 4 out; decide Long Reads, X on the hub and the next build."
+      "focus": "Eval posts 2 to 4; build-in-public cadence reviewed; decide Long Reads and X on the hub."
+    },
+    {
+      "week": "Jan 18–28",
+      "focus": "Measure each track's impact against its baseline; re-chart."
     }
   ],
   "parked": [
     {
+      "item": "Insight layer on the graph",
+      "until": "premise grounding clears the 50% go line"
+    },
+    {
       "item": "Public NYC AI Rooms MCP server",
-      "until": "the 5 January review; first January build candidate"
-    },
-    {
-      "item": "New graph lanes and sources",
-      "until": "the 5 January review"
-    },
-    {
-      "item": "Agent factory features beyond the CI review",
-      "until": "the 5 January review"
+      "until": "the January queue review"
     },
     {
       "item": "GTM-OS hub and GTM University",
-      "until": "11 January"
+      "until": "the January queue review"
     },
     {
-      "item": "X surfaces on the hub",
-      "until": "11 January"
+      "item": "Auto-merge on any tier",
+      "until": "the factory's Milestone 2 read-out"
     }
   ]
 }
