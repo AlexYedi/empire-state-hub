@@ -69,7 +69,7 @@ export const JOURNAL_PATTERNS = {
         max: 57,
         bars: [
           { label: "with the checker", value: 54, display: "54 of 57", accent: true },
-          { label: "no checker", value: 37, display: "37 of 57", muted: true },
+          { label: "no checker", value: 32, display: "32 of 57", muted: true },
         ],
         note: "A clear win: it does the first pass now.",
       },
